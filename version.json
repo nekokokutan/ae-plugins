@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "plugins": {
+    "version": "1.0.0",
+    "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.0.0/7ZONE-Plugins-Setup.exe",
+    "sha256": "9c4f062068f53194bd11bffa8da631d2d628f9e8b75cb516c464f250387dda51",
+    "notes": ""
+  },
+  "nexus": {
+    "version": "2.5.0",
+    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.5.0/7ZONE-Nexus-Setup.exe",
+    "sha256": "0c1fe3d500360c6f03550a220096e98feaeea9aefc9c88f3f7e00df2e3bfc6f4",
+    "notes": ""
+  },
+  "vigia": {
+    "version": "2.6.0",
+    "url": "https://github.com/nekokokutan/vigia/releases/download/v2.6.0/Vigia-Setup-2.6.0.exe",
+    "sha256": "1b31a45d91259cafc0139dbaea1f1f824f0bed0bf149f5bcab86ec5c8b49a8cf",
+    "notes": ""
+  }
+}
