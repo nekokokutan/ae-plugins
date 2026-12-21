@@ -1,8 +1,14 @@
 <p align="center"><img src="media/banner.jpg" alt="7ZONE plug-ins for After Effects"></p>
 
-**Real physics, real 3D and real light inside After Effects.** No expressions, no fake wiggle, no external 3D app. Native C++ plug-ins driven by your comp's own camera and 3D lights.
+<h3 align="center">Real physics, real 3D and real light inside After Effects.</h3>
 
-Made by an animator, for animators.
+<p align="center">Simulated, not keyframed, and driven by your comp's own camera and 3D lights. No external 3D app.</p>
+
+<p align="center">
+  <a href="../../releases/latest"><img src="media/download.png" alt="Download the plug-ins" width="380"></a>
+</p>
+
+<p align="center"><a href="https://nekokokutan.gumroad.com/l/7zone_plugins_ae">Buy a license on Gumroad</a> · <a href="../../releases/latest">All downloads</a> · <a href="https://github.com/nekokokutan/nexus">Nexus, the free panel</a></p>
 
 ---
 
@@ -42,15 +48,16 @@ A real liquid simulation inside a layer. Fill a glass or a logo, slosh it with t
 ### Details
 
 - Windows 64-bit · After Effects 2024 / 2025
-- Free trial (watermark on render), lifetime updates, up to 3 machines per license
+- Free trial (watermark on render). A license removes it, includes free updates and works on up to 3 machines
 - Comes with **[Nexus](https://github.com/nekokokutan/nexus)**, the free panel
 
 ### Get it
 
-**[Gumroad](https://nekokokutan.gumroad.com/l/7zone_plugins_ae)**
+1. Download `7ZONE-Plugins-Setup.exe` from **[Releases](../../releases/latest)** and run it. Windows may show a blue "Windows protected your PC" screen for new apps: click **More info → Run anyway**.
+2. Try everything with the watermark. When you like it, buy a license on **[Gumroad](https://nekokokutan.gumroad.com/l/7zone_plugins_ae)**.
 
 ---
 
-The plug-ins are closed source. This page is just a showcase.
+The plug-ins are closed source. This page hosts the installer and shows what's inside.
 
 © 7ZONE. All rights reserved.
