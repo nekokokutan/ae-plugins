@@ -4,24 +4,32 @@
     "version": "1.0.3",
     "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.0.3/7ZONE-Plugins-Setup.exe",
     "sha256": "09bfb49ff9d505fd4b85875337f9593790fbba9f5468c97014e75cc8411e1507",
+    "sig_key": "k1",
+    "sig": "j0PmwVYtAEk6hSKjLsSvENnIWwsnbNrxBMxva6lTULsL2uXsygRtXl+RWg8NQwsjKZeMtahbfyd2lfLhUcmBDg==",
     "notes": ""
   },
   "nexus": {
     "version": "2.5.3",
     "url": "https://github.com/nekokokutan/nexus/releases/download/v2.5.3/7ZONE-Nexus-Setup.exe",
     "sha256": "8f6cfd7b2747ccdebe5b699ce831a5b99c52eecca2a7df4f02184e5a8d38e22d",
+    "sig_key": "k1",
+    "sig": "jLQUU93ZdC0TccyyKG/EZwPEUEaXuuAdbGx1CLSIKxzRYjz4cEyIZhc5LDC/V/eMxr11cD6cBvgNmkWHMQTnAQ==",
     "notes": ""
   },
   "vigia": {
     "version": "2.13.0",
     "url": "https://github.com/nekokokutan/flare/releases/download/v2.13.0/Flare-Setup-2.13.0.exe",
     "sha256": "95430b49187b00d4bee2f4619696924da8b1090994c455d757cca4a6bf9911a7",
+    "sig_key": "k1",
+    "sig": "+xZE6gkpNJEnbN9uuZRdumCCpLrIh0cKhQy82IBD7s6vmdCzJsBWjBoG4iQ2zeEr42oSADgu6JIdtS8eaJVkAg==",
     "notes": ""
   },
   "rittomi": {
     "version": "0.0.6",
     "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.6/Rittomi-Live-Setup-0.0.6.exe",
     "sha256": "c76d2b5947b4b3415352b79f6f89e0c4b327fde071c3eb692b13ba2bd4c6c935",
+    "sig_key": "k1",
+    "sig": "GdcArBcual28DwFcRSz2tgiItCnTivzW61KcW7+ysBr+emjUQTdDe3dUurSfzvTj55nne79DGRnkOOzUl8JQBQ==",
     "notes": "",
     "changes": {
       "pt": [
@@ -42,6 +50,8 @@
     "version": "0.0.6",
     "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.6/Rittomi-Studio-Setup-0.0.6.exe",
     "sha256": "76c34018a8552a9abf746bded42f1d6e44e4e9ca5ab28acc04562751f260d8df",
+    "sig_key": "k1",
+    "sig": "HV3Dv6DatSQWz729edYQz1Q3P7TR0lePaG6KO8xtuU0S1BQJihVD3intpbflNLPMn0Ov4HQkrE7k6vlEXphwBw==",
     "notes": "",
     "changes": {
       "pt": [
@@ -62,6 +72,8 @@
     "version": "1.4.0",
     "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.4.0/Nowbar-1.4.0.exe",
     "sha256": "47455c0faf302233946b2216fba5b9e91b1601ecec560be2a898c2f82f2c34de",
+    "sig_key": "k1",
+    "sig": "05Vz/4au0VBbv45KrTrfNs0UQW12382rUxDXY2wasBithVnG87Ko6xAcJ0JZeTF/0mn6dQkM6gdaZyLOSQQ0Aw==",
     "notes": "",
     "changes": {
       "pt": [
