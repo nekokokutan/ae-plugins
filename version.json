@@ -17,5 +17,17 @@
     "url": "https://github.com/nekokokutan/vigia/releases/download/v2.6.0/Vigia-Setup-2.6.0.exe",
     "sha256": "1b31a45d91259cafc0139dbaea1f1f824f0bed0bf149f5bcab86ec5c8b49a8cf",
     "notes": ""
+  },
+  "rittomi": {
+    "version": "0.0.2",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.2/Rittomi-Setup-0.0.2.exe",
+    "sha256": "549cd13e25f2b498ce9912e556a5d3d6637dd134e855f27bc3d2220700b74ecb",
+    "notes": ""
+  },
+  "rittomi_studio": {
+    "version": "0.0.2",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.2/Rittomi-Studio-Setup-0.0.2.exe",
+    "sha256": "fbc990e75733acc3b18a2f4a3bf82015ef9858dcb056fad97c2bf3a9779267c3",
+    "notes": ""
   }
 }
