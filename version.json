@@ -29,5 +29,11 @@
     "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.3/Rittomi-Studio-Setup-0.0.3.exe",
     "sha256": "bda7e559603657174d6228e3de41eb87d6a0ac027da6c07fdee634bb079b6163",
     "notes": ""
+  },
+  "widget": {
+    "version": "1.1.0",
+    "url": "https://github.com/nekokokutan/7-widget/releases/download/v1.1.0/7-Widget-1.1.0.exe",
+    "sha256": "22c86af0ed9b91dd39a404affd9c74d9746b8f01e0a35630127cccc4872c8ee9",
+    "notes": ""
   }
 }
