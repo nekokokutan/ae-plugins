@@ -69,28 +69,32 @@
     }
   },
   "widget": {
-    "version": "1.4.0",
-    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.4.0/Nowbar-1.4.0.exe",
-    "sha256": "47455c0faf302233946b2216fba5b9e91b1601ecec560be2a898c2f82f2c34de",
+    "version": "1.5.0",
+    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.5.0/Nowbar-1.5.0.exe",
+    "sha256": "b38d2852b76c089f400c41194e5e41f5fa8e67b8c846150509bb18fe8452f0d0",
     "sig_key": "k1",
-    "sig": "05Vz/4au0VBbv45KrTrfNs0UQW12382rUxDXY2wasBithVnG87Ko6xAcJ0JZeTF/0mn6dQkM6gdaZyLOSQQ0Aw==",
+    "sig": "zcL5OU0jv2rTsspL3ZferCSD4SZxWIX7YO7nVMPHLBbKQQJYoUTZIg2k9UldhIDd/l1Xt6u94vyDMuTRELrQBw==",
     "notes": "",
     "changes": {
       "pt": [
-        "Bordas novas na janela: cantos maiores e mais suaves, linha mais fina e sombra leve.",
-        "Os botões da janela agora são minimizar, maximizar e fechar. Clique duplo no topo também maximiza.",
-        "Fechar deixa o Nowbar na bandeja, e a música continua no OBS. Para sair de vez, use o ícone da bandeja ou Ajustes.",
-        "Em janela estreita, o menu lateral vira ícones, e a janela pode ficar menor do que antes.",
-        "Na primeira vez, o Nowbar abre em português ou inglês, seguindo o Windows. Dá para trocar em Ajustes.",
-        "A prévia mantém a mesma altura em todos os modelos, e a lista não pula mais quando você escolhe um."
+        "O botão de atualizar agora vira a barra de progresso. Você continua usando, e o Nowbar reabre sozinho.",
+        "Agora dá para instalar o Nowbar, com atalho no menu Iniciar e sem pedir administrador. Usar o .exe sem instalar continua valendo.",
+        "Reparar, instalação limpa e desinstalar, em Ajustes ou nos Aplicativos instalados do Windows. Antes, ele lista o que sai e o que fica.",
+        "Pare o mouse numa opção, ou segure o clique, e um aviso curto explica o que ela faz.",
+        "Atualização mais segura: o Nowbar só aceita versão nova assinada por nós.",
+        "O instalador pergunta o idioma primeiro, e o Nowbar já abre no escolhido.",
+        "Trocar de aba ficou mais suave: a página abre no clique, e o marcador desliza até ela.",
+        "Seus perfis estão mais seguros: um arquivo de ajustes danificado é guardado em cópia, em vez de ser trocado por um vazio."
       ],
       "en": [
-        "New window edges: bigger, smoother corners, a finer border and a soft shadow.",
-        "The window buttons are now minimize, maximize and close. Double-click the top to maximize too.",
-        "Close keeps Nowbar in the tray, so the music stays in OBS. To quit for good, use the tray icon or Settings.",
-        "In a narrow window, the sidebar turns into icons, and the window can get smaller than before.",
-        "On first run, Nowbar opens in Portuguese or English, following Windows. You can change it in Settings.",
-        "The preview keeps the same height on every look, so the list no longer jumps when you pick one."
+        "The update button now fills up while the new version downloads. You keep using Nowbar, and it reopens on its own.",
+        "You can now install Nowbar, with a Start menu shortcut and no administrator needed. Using the .exe without installing still works.",
+        "Repair, clean install and uninstall, in Settings or in Windows' Installed apps. It lists what goes and what stays first.",
+        "Rest the mouse on an option, or hold the click, and a short note explains what it does.",
+        "Safer updates: Nowbar only accepts a new version signed by us.",
+        "The installer asks for the language first, and Nowbar opens in the one you pick.",
+        "Switching tabs is smoother: the page opens on the click, and the marker slides to it.",
+        "Your profiles are safer: a damaged settings file is kept as a copy instead of being replaced by a blank one."
       ]
     }
   }
