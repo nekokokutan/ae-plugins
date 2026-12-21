@@ -59,26 +59,26 @@
     }
   },
   "widget": {
-    "version": "1.3.0",
-    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.3.0/Nowbar-1.3.0.exe",
-    "sha256": "1868f6026691ed590d1864cb18ec112ee031e1bed16dec7c0886885d5a5d8eed",
+    "version": "1.4.0",
+    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.4.0/Nowbar-1.4.0.exe",
+    "sha256": "47455c0faf302233946b2216fba5b9e91b1601ecec560be2a898c2f82f2c34de",
     "notes": "",
     "changes": {
       "pt": [
-        "Painel novo: menu na lateral, a prévia sempre à vista e uma explicação curta nas opções que precisam.",
-        "Ao copiar o link, aparecem os quatro passos para colocar no OBS, com o tamanho certo do seu cartão.",
-        "Quando sai uma versão nova, uma janela mostra o que mudou: Atualizar agora, Depois ou Pular esta versão. Nunca durante uma live ou gravação.",
-        "O Nowbar não se atualiza mais sem perguntar. Se você preferir assim, ligue Atualizar sem perguntar nos Ajustes.",
-        "Os modelos Pílula e Pôster foram corrigidos, e o Terminal segue o idioma do cartão.",
-        "Abrir o Nowbar logo depois de fechar funciona sempre."
+        "Bordas novas na janela: cantos maiores e mais suaves, linha mais fina e sombra leve.",
+        "Os botões da janela agora são minimizar, maximizar e fechar. Clique duplo no topo também maximiza.",
+        "Fechar deixa o Nowbar na bandeja, e a música continua no OBS. Para sair de vez, use o ícone da bandeja ou Ajustes.",
+        "Em janela estreita, o menu lateral vira ícones, e a janela pode ficar menor do que antes.",
+        "Na primeira vez, o Nowbar abre em português ou inglês, seguindo o Windows. Dá para trocar em Ajustes.",
+        "A prévia mantém a mesma altura em todos os modelos, e a lista não pula mais quando você escolhe um."
       ],
       "en": [
-        "New panel: sidebar, the preview always in sight, and a short explanation next to the options that need one.",
-        "Copying the link shows the four steps to add it to OBS, with the right size for your card.",
-        "When a new version is out, a window shows what changed: Update now, Later or Skip this version. Never during a live or a recording.",
-        "Updates no longer install without asking. If you prefer that, turn on Update without asking in Settings.",
-        "The Pill and Poster layouts were fixed, and the Terminal layout now follows the card language.",
-        "Opening Nowbar right after closing it works every time."
+        "New window edges: bigger, smoother corners, a finer border and a soft shadow.",
+        "The window buttons are now minimize, maximize and close. Double-click the top to maximize too.",
+        "Close keeps Nowbar in the tray, so the music stays in OBS. To quit for good, use the tray icon or Settings.",
+        "In a narrow window, the sidebar turns into icons, and the window can get smaller than before.",
+        "On first run, Nowbar opens in Portuguese or English, following Windows. You can change it in Settings.",
+        "The preview keeps the same height on every look, so the list no longer jumps when you pick one."
       ]
     }
   }
