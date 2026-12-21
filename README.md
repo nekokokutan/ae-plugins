@@ -1,4 +1,4 @@
-<p align="center"><img src="media/banner.jpg" alt="7ZONE plug-ins for After Effects"></p>
+<p align="center"><img src="media/banner.png" alt="7ZONE plug-ins for After Effects: 7PhysX, 7Poly, 7Lume, 7Flux and 7Liquid" width="100%"></p>
 
 <h3 align="center">5 plug-ins that bring real physics, 3D, light, particles and liquid to After Effects.</h3>
 
