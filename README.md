@@ -6,31 +6,32 @@ Made by an animator, for animators.
 
 ---
 
-### <img src="media/logo-7physx.png" height="28" alt="7PhysX">
+### ✦ 7PhysX
 
 A real physics engine. Drop pins on your art and it moves with weight: hair, tails, ears, capes and props sway on their own. Colliders, auto sway and Perfect Loop for stickers and emotes.
 
-<p><img src="media/7physx-reactive.gif" width="49%"> <img src="media/7physx-collider.gif" width="49%"></p>
+<p><img src="media/7physx.gif" width="49%"> <img src="media/7physx-2.gif" width="49%"></p>
 
-### <img src="media/logo-7poly.png" height="28" alt="7Poly">
+### ✦ 7Poly
 
 A 3D mesh that reacts to your AE camera. Poses on a slider, deformers, displacement, lighting, reflections, depth of field and occlusion with other 3D layers.
 
-<p><img src="media/7poly.gif" width="100%"></p>
+<p><img src="media/7poly.gif" width="49%"> <img src="media/7poly-light.gif" width="49%"></p>
+<p><img src="media/7poly-sway.gif" width="100%"></p>
 
-### <img src="media/logo-7lume.png" height="28" alt="7Lume">
+### ✦ 7Lume
 
 Relight flat 2D art with your comp's 3D lights. Normal maps, rim light, cast shadows and a toon look in one effect.
 
 <p><img src="media/7lume.gif" width="100%"></p>
 
-### <img src="media/logo-7flux.png" height="28" alt="7Flux">
+### ✦ 7Flux
 
 A particle emitter in true 3D with the comp camera, lights, depth of field and motion blur. Fireflies, snow, embers, skies, clouds and light trails.
 
 <p><img src="media/7flux.gif" width="100%"></p>
 
-### <img src="media/logo-7liquid.png" height="28" alt="7Liquid">
+### ✦ 7Liquid
 
 A real liquid simulation inside a layer. Fill a glass or a logo, slosh it with the layer's motion. Water, honey, milk, oil, slime, lava, paint or cartoon water.
 
