@@ -7,9 +7,9 @@
     "notes": ""
   },
   "nexus": {
-    "version": "2.5.0",
-    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.5.0/7ZONE-Nexus-Setup.exe",
-    "sha256": "0c1fe3d500360c6f03550a220096e98feaeea9aefc9c88f3f7e00df2e3bfc6f4",
+    "version": "2.5.1",
+    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.5.1/7ZONE-Nexus-Setup.exe",
+    "sha256": "13fb791c0a69584e546bbf92e1616a7c3b8398f52c4aa6f0d527ba97e0bf014d",
     "notes": ""
   },
   "vigia": {
