@@ -13,9 +13,9 @@
     "notes": ""
   },
   "vigia": {
-    "version": "2.11.0",
-    "url": "https://github.com/nekokokutan/flare/releases/download/v2.11.0/Flare-Setup-2.11.0.exe",
-    "sha256": "750a95edb5bf4600dd6bf807712518a880d7598911be2d92dea8fe26d0fddfdb",
+    "version": "2.12.0",
+    "url": "https://github.com/nekokokutan/flare/releases/download/v2.12.0/Flare-Setup-2.12.0.exe",
+    "sha256": "63f946dbefb5996f903a75d45f40fc8428763a58831e7338efa0d71752717d72",
     "notes": ""
   },
   "rittomi": {
