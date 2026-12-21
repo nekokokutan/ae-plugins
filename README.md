@@ -1,60 +1,89 @@
 <p align="center"><img src="media/banner.jpg" alt="7ZONE plug-ins for After Effects"></p>
 
-<h3 align="center">Real physics, real 3D and real light inside After Effects.</h3>
+<h3 align="center">5 plug-ins that bring real physics, 3D, light, particles and liquid to After Effects.</h3>
 
-<p align="center">Simulated, not keyframed, and driven by your comp's own camera and 3D lights. No external 3D app.</p>
+<p align="center">Hair swings, flags wave and water splashes on their own, so you don't animate every frame by hand.<br>They follow your comp's own camera and 3D lights. No external 3D app.</p>
 
 <p align="center">
   <a href="../../releases/latest"><img src="media/download.png" alt="Download the plug-ins" width="380"></a>
 </p>
 
-<p align="center"><a href="https://nekokokutan.gumroad.com/l/7zone_plugins_ae">Buy a license on Gumroad</a> · <a href="../../releases/latest">All downloads</a> · <a href="https://github.com/nekokokutan/nexus">Nexus, the free panel</a></p>
+<p align="center"><b>Free trial of all 5, no key needed</b> (watermark on the render) · Windows · After Effects 2024 / 2025</p>
+
+<p align="center"><sub>Windows showed a warning? <a href="#-is-it-safe">It's not a virus, here's why</a>.</sub></p>
+
+<p align="center"><a href="https://nekokokutan.gumroad.com/l/7zone_plugins_ae">Buy a license (prices on Gumroad)</a> · <a href="../../releases/latest">All downloads</a> · <a href="https://github.com/nekokokutan/nexus">Nexus, our free After Effects panel</a></p>
 
 ---
 
-### ✦ 7PhysX
+## ✦ 7PhysX: hair, tails and capes that move on their own
 
-A real physics engine. Drop pins on your art and it moves with weight: hair, tails, ears, capes and props sway on their own. Colliders, auto sway and Perfect Loop for stickers and emotes.
+A real physics engine. Drop pins on your art and it moves with weight: hair, tails, ears, capes and props sway by themselves. It can bump into other shapes (colliders), sway with no motion at all, and close a Perfect Loop for stickers and emotes.
 
-<p><img src="media/7physx.gif" width="49%"> <img src="media/7physx-2.gif" width="49%"></p>
+<p><img src="media/7physx.gif" width="100%" alt="7PhysX: a character's layers react to movement, and fixed points stay in place"></p>
+<p><img src="media/7physx-2.gif" width="100%" alt="7PhysX: a hook swings like a pendulum, and strands collide with the ground"></p>
 
-### ✦ 7Poly
+## ✦ 7Poly: bend flat art in real 3D
 
-A 3D mesh that reacts to your AE camera. Poses on a slider, deformers, displacement, lighting, reflections, depth of field and occlusion with other 3D layers.
+Puts a 3D mesh on your layer, so you can bend it like cloth or turn a face. It reacts to your After Effects camera and lights. Save poses and blend them with a slider. It also does reflections, depth of field and relief from a texture, and other 3D layers can pass in front of or behind it.
 
-<p><img src="media/7poly.gif" width="49%"> <img src="media/7poly-light.gif" width="49%"></p>
-<p><img src="media/7poly-sway.gif" width="100%"></p>
+<p><img src="media/7poly-sway.gif" width="100%" alt="7Poly: a flag waving with 3D depth, next to a plain After Effects one"></p>
+<p><img src="media/7poly.gif" width="100%" alt="7Poly: a wolf's face posed with a controller"></p>
+<p><img src="media/7poly-light.gif" width="100%" alt="7Poly: a bent mesh reacting to a 3D light"></p>
 
-### ✦ 7Lume
+## ✦ 7Lume: light up flat drawings
 
-Relight flat 2D art with your comp's 3D lights. Normal maps, rim light, cast shadows and a toon look in one effect.
+Makes 2D art look lit, with shadows and shine, using your comp's 3D lights. Move a light and the drawing responds. Has rim light, cast shadows, a toon look and normal map support.
 
-<p><img src="media/7lume.gif" width="100%"></p>
+<p><img src="media/7lume.gif" width="100%" alt="7Lume: a metal plate and a photo of a cat relit with moving lights"></p>
 
-### ✦ 7Flux
+## ✦ 7Flux: particles in true 3D
 
-A particle emitter in true 3D with the comp camera, lights, depth of field and motion blur. Fireflies, snow, embers, skies, clouds and light trails.
+Fireflies, snow, embers, skies, clouds and light trails. Your camera can fly right through them, with your comp's lights, depth of field and motion blur.
 
-<p><img src="media/7flux.gif" width="100%"></p>
+<p><img src="media/7flux.gif" width="100%" alt="7Flux: a camera flying through fireflies, and colored clouds lit by two lights"></p>
 
-### ✦ 7Liquid
+## ✦ 7Liquid: real liquid inside a layer
 
-A real liquid simulation inside a layer. Fill a glass or a logo, slosh it with the layer's motion. Water, honey, milk, oil, slime, lava, paint or cartoon water.
+Fill a glass or a logo and slosh it with the layer's motion. Water, honey, milk, oil, slime, lava, paint or cartoon water.
 
-<p><img src="media/7liquid.gif" width="100%"></p>
+<p><img src="media/7liquid.gif" width="100%" alt="7Liquid: a tap filling a box with water, and a water gun splashing on shapes"></p>
 
 ---
 
-### Details
+## ✦ Free or paid?
 
-- Windows 64-bit · After Effects 2024 / 2025
-- Free trial (watermark on render). A license removes it, includes free updates and works on one PC at a time (activate on a new PC and it moves there)
-- Comes with **[Nexus](https://github.com/nekokokutan/nexus)**, the free panel
+| | Free trial | License |
+|---|---|---|
+| Price | Free, no key needed | See [Gumroad](https://nekokokutan.gumroad.com/l/7zone_plugins_ae) |
+| What you get | All 5 plug-ins, every control | All 5, or just the one you want |
+| Your render | Has a watermark | No watermark |
+| Updates | Free | Free |
 
-### Get it
+A license works on one PC at a time. Activate it on a new PC and it moves there. The trial does everything the paid version does, so try it before you buy.
 
-1. Download `7ZONE-Plugins-Setup.exe` from **[Releases](../../releases/latest)** and run it. Windows may show a blue "Windows protected your PC" screen for new apps: click **More info → Run anyway**.
-2. Try everything with the watermark. When you like it, buy a license on **[Gumroad](https://nekokokutan.gumroad.com/l/7zone_plugins_ae)**.
+[Nexus](https://github.com/nekokokutan/nexus), our panel for After Effects, is a separate download and it's free.
+
+## ✦ Install
+
+1. Download `7ZONE-Plugins-Setup.exe` from **[Releases](../../releases/latest)**.
+2. Close After Effects and run it. It finds your After Effects by itself, just pick the plug-ins you want and click **Install**.
+3. Open After Effects, select a layer and go to **Effect → 7ZONE**. All the plug-ins are there.
+4. Bought a license? Click the activate button in the plug-in's settings (Effect Controls) and paste the key from your Gumroad purchase.
+
+Want them gone? Run the same installer and use the **Remove** tab.
+
+## ✦ Is it safe?
+
+- **Who makes it:** Neko_Kokutan, under the name 7ZONE. The plug-ins are closed source, so this page has the installer but not the code.
+- **Your work stays on your PC:** the plug-ins don't upload your projects, footage or renders.
+- **When it goes online:** to look for updates here on GitHub, and to activate and re-check your license with the 7ZONE server (your key, your PC's name and an ID for that PC). Once activated, you can work offline for up to 3 days at a time.
+- **Updates:** new versions download from this page by themselves, and only run if the file matches the published SHA-256 (the file's fingerprint). Nothing installs until you click. You can turn this off in the activation window.
+
+> [!CAUTION]
+> **Windows may say this app could be a virus. It isn't.** The installer just doesn't have a paid Windows signature yet, so SmartScreen shows a blue "Windows protected your PC" screen.
+>
+> To open it, click **More info → Run anyway**. Want to check your file first? Its SHA-256 is next to the download on the [release page](../../releases/latest). In PowerShell, run `Get-FileHash` on the file and compare.
 
 ## ✦ Our other apps
 
@@ -68,7 +97,5 @@ A real liquid simulation inside a layer. Fill a glass or a logo, slosh it with t
 </p>
 
 ---
-
-The plug-ins are closed source. This page hosts the installer and shows what's inside.
 
 © 7ZONE. All rights reserved.
