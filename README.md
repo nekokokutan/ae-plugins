@@ -48,7 +48,7 @@ A real liquid simulation inside a layer. Fill a glass or a logo, slosh it with t
 ### Details
 
 - Windows 64-bit · After Effects 2024 / 2025
-- Free trial (watermark on render). A license removes it, includes free updates and works on up to 3 machines
+- Free trial (watermark on render). A license removes it, includes free updates and works on one PC at a time (activate on a new PC and it moves there)
 - Comes with **[Nexus](https://github.com/nekokokutan/nexus)**, the free panel
 
 ### Get it
