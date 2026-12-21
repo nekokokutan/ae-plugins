@@ -19,16 +19,44 @@
     "notes": ""
   },
   "rittomi": {
-    "version": "0.0.5",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.5/Rittomi-Live-Setup-0.0.5.exe",
-    "sha256": "cb45654e78a6a2543a780775e09817546c3d13522f6f919d243b81567f8b27eb",
-    "notes": ""
+    "version": "0.0.6",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.6/Rittomi-Live-Setup-0.0.6.exe",
+    "sha256": "c76d2b5947b4b3415352b79f6f89e0c4b327fde071c3eb692b13ba2bd4c6c935",
+    "notes": "",
+    "changes": {
+      "pt": [
+        "O aviso de versão nova agora é grande e conta o que mudou.",
+        "\"Buscar atualizações\" no ícone da bandeja confere na hora.",
+        "O aviso nunca aparece enquanto o OBS mostra o personagem. Ele espera terminar.",
+        "Nos Ajustes, \"O que mudou nesta versão\" abre esta lista quando você quiser."
+      ],
+      "en": [
+        "The new version window is now big and tells you what changed.",
+        "\"Check for updates\" in the tray icon checks right away.",
+        "The window never shows up while OBS is showing your character. It waits until that ends.",
+        "In Settings, \"What changed in this version\" opens this list whenever you want."
+      ]
+    }
   },
   "rittomi_studio": {
-    "version": "0.0.5",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.5/Rittomi-Studio-Setup-0.0.5.exe",
-    "sha256": "b46b27db05c74bfafaf734d43ef712f94c3df44e6d70ab32330a605c865d29cc",
-    "notes": ""
+    "version": "0.0.6",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.6/Rittomi-Studio-Setup-0.0.6.exe",
+    "sha256": "76c34018a8552a9abf746bded42f1d6e44e4e9ca5ab28acc04562751f260d8df",
+    "notes": "",
+    "changes": {
+      "pt": [
+        "O aviso de versão nova agora é grande e conta o que mudou.",
+        "\"Buscar atualizações\" no menu Editar confere na hora.",
+        "O aviso nunca aparece enquanto o OBS mostra o personagem. Ele espera terminar.",
+        "Em Preferências › Versão, \"O que mudou nesta versão\" abre esta lista quando você quiser."
+      ],
+      "en": [
+        "The new version window is now big and tells you what changed.",
+        "\"Check for updates\" in the Edit menu checks right away.",
+        "The window never shows up while OBS is showing your character. It waits until that ends.",
+        "In Preferences › Version, \"What changed in this version\" opens this list whenever you want."
+      ]
+    }
   },
   "widget": {
     "version": "1.3.0",
