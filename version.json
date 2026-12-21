@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "plugins": {
-    "version": "1.0.0",
-    "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.0.0/7ZONE-Plugins-Setup.exe",
-    "sha256": "74dddf20b898e43a238e9a63874d92825692838ed620524b0d4efc06972ae4c6",
+    "version": "1.0.1",
+    "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.0.1/7ZONE-Plugins-Setup.exe",
+    "sha256": "1130cf8a8ef7001fa0827d58bfd96c5b5a82fb82fc56b5c504ad83c74f38fd0e",
     "notes": ""
   },
   "nexus": {
@@ -19,15 +19,15 @@
     "notes": ""
   },
   "rittomi": {
-    "version": "0.0.3",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.3/Rittomi-Live-Setup-0.0.3.exe",
-    "sha256": "8d32156b8c5894d4b8f9d56448a91dc05e91bb9b3dd9c8aadedb392d0022cb54",
+    "version": "0.0.4",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.4/Rittomi-Live-Setup-0.0.4.exe",
+    "sha256": "46a06a57e8c50370edd0dafa29985fc79b080645ea2507f41646f40b92bf0034",
     "notes": ""
   },
   "rittomi_studio": {
-    "version": "0.0.3",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.3/Rittomi-Studio-Setup-0.0.3.exe",
-    "sha256": "bda7e559603657174d6228e3de41eb87d6a0ac027da6c07fdee634bb079b6163",
+    "version": "0.0.4",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.4/Rittomi-Studio-Setup-0.0.4.exe",
+    "sha256": "8e87fcb103104a11fd04eace4323d09459849aeb7f86a2d718f7d944d2cf7e97",
     "notes": ""
   },
   "widget": {
