@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "plugins": {
-    "version": "1.0.2",
-    "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.0.2/7ZONE-Plugins-Setup.exe",
-    "sha256": "f875ec1e2ce478ae2cae708248b61b6778430317923fc1d371f2abcc1a11572d",
+    "version": "1.0.3",
+    "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.0.3/7ZONE-Plugins-Setup.exe",
+    "sha256": "09bfb49ff9d505fd4b85875337f9593790fbba9f5468c97014e75cc8411e1507",
     "notes": ""
   },
   "nexus": {
-    "version": "2.5.2",
-    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.5.2/7ZONE-Nexus-Setup.exe",
-    "sha256": "b952644675be262512bb355304531e53eec9cdf414b94815273d1cfc4a39cac5",
+    "version": "2.5.3",
+    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.5.3/7ZONE-Nexus-Setup.exe",
+    "sha256": "8f6cfd7b2747ccdebe5b699ce831a5b99c52eecca2a7df4f02184e5a8d38e22d",
     "notes": ""
   },
   "vigia": {
@@ -19,15 +19,15 @@
     "notes": ""
   },
   "rittomi": {
-    "version": "0.0.4",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.4/Rittomi-Live-Setup-0.0.4.exe",
-    "sha256": "46a06a57e8c50370edd0dafa29985fc79b080645ea2507f41646f40b92bf0034",
+    "version": "0.0.5",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.5/Rittomi-Live-Setup-0.0.5.exe",
+    "sha256": "cb45654e78a6a2543a780775e09817546c3d13522f6f919d243b81567f8b27eb",
     "notes": ""
   },
   "rittomi_studio": {
-    "version": "0.0.4",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.4/Rittomi-Studio-Setup-0.0.4.exe",
-    "sha256": "8e87fcb103104a11fd04eace4323d09459849aeb7f86a2d718f7d944d2cf7e97",
+    "version": "0.0.5",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.5/Rittomi-Studio-Setup-0.0.5.exe",
+    "sha256": "b46b27db05c74bfafaf734d43ef712f94c3df44e6d70ab32330a605c865d29cc",
     "notes": ""
   },
   "widget": {
