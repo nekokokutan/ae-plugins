@@ -22,12 +22,12 @@
     "version": "0.0.3",
     "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.3/Rittomi-Live-Setup-0.0.3.exe",
     "sha256": "8d32156b8c5894d4b8f9d56448a91dc05e91bb9b3dd9c8aadedb392d0022cb54",
-    "notes": "Red dot on the OBS button while OBS is capturing your character. Fixed: the app could miss that your stream had started."
+    "notes": ""
   },
   "rittomi_studio": {
     "version": "0.0.3",
     "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.3/Rittomi-Studio-Setup-0.0.3.exe",
     "sha256": "bda7e559603657174d6228e3de41eb87d6a0ac027da6c07fdee634bb079b6163",
-    "notes": "Rittomi Studio 0.0.3."
+    "notes": ""
   }
 }
