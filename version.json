@@ -73,42 +73,40 @@
     }
   },
   "rittomi": {
-    "version": "0.0.8",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.8/Rittomi-Live-Setup-0.0.8.exe",
-    "sha256": "ceb2226b4aa70fef33091f7a405a950e69c4a2e6ab2bde46c7e5db2e26d561f3",
+    "version": "0.0.9",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.9/Rittomi-Live-Setup-0.0.9.exe",
+    "sha256": "48a8fc69ffdad2331d0eb4c3b596653cda88d7b1bcd60ad691fbcb613d44501d",
     "sig_key": "k1",
-    "sig": "S5jvWTwYhaIa3ISFwRaL6+9SnZyNLy8FvbbkWLgb77e/+b6HIoTKILf1OFSo7ybucU62odBcpXpQkMO6dUBjCA==",
+    "sig": "JlhQiRp2o1UpNrbhXYwipPYJCJF/DclaR1CMn/8Fd4bisuuiIkOKYZELoABLiVWdqOz4nagTcl0oLArvfISbDw==",
     "notes": "",
     "changes": {
       "pt": [
-        "O instalador agora começa perguntando o idioma, e o app já abre nele.",
-        "Já instalado? O instalador oferece Reparar, Instalação limpa (apaga ajustes e login, mantém seus personagens e projetos) e Desinstalar.",
-        "As atualizações agora vêm assinadas: o app só baixa uma versão nova se tiver certeza de que ela é da 7ZONE."
+        "A webcam só liga quando você clica para usar. Quem já usa a webcam continua igual.",
+        "O rastreio do rosto não manda mais nada ao Google. Só o modelo do rosto é baixado.",
+        "Avisos de atualização mais claros: cada um diz o que aconteceu e o que fazer em seguida."
       ],
       "en": [
-        "The installer now starts by asking your language, and the app opens in it.",
-        "Already installed? The installer offers Repair, Clean install (erases settings and login, keeps your characters and projects) and Uninstall.",
-        "Updates are now signed: the app only downloads a new version if it is sure it comes from 7ZONE."
+        "The webcam only turns on when you click to use it. If you already use it, nothing changes.",
+        "Face tracking no longer sends anything to Google. Only the face model is downloaded.",
+        "Clearer update messages: each one says what happened and what to do next."
       ]
     }
   },
   "rittomi_studio": {
-    "version": "0.0.8",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.8/Rittomi-Studio-Setup-0.0.8.exe",
-    "sha256": "f95dca5bc401a4f7982f239a96b70dba7202462b9be33df2a4b1a896b079c3dd",
+    "version": "0.0.9",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.9/Rittomi-Studio-Setup-0.0.9.exe",
+    "sha256": "3129108fece1cf11e205429f3a88b0b5f17fbd25aa4245bc10769c53e3173920",
     "sig_key": "k1",
-    "sig": "aVThE2UtyMCtEEToIbNJSocZdILJNPJIdUsT6zTPM9qaDc/kB9XHu3M/icZkZ+G2R+iFNBFQdDqH/endDfvWBg==",
+    "sig": "12PY/SmqSfZ+fYvPhebCh0S6LjbI4rG8nS0PTWHc356AK+pN6JaNTjbMaGM04CB5VU+rEnwuC3UUHqjP5J51Ag==",
     "notes": "",
     "changes": {
       "pt": [
-        "O instalador agora começa perguntando o idioma, e o app já abre nele.",
-        "Já instalado? O instalador oferece Reparar, Instalação limpa (apaga ajustes e login, mantém seus personagens e projetos) e Desinstalar.",
-        "As atualizações agora vêm assinadas: o app só baixa uma versão nova se tiver certeza de que ela é da 7ZONE."
+        "O rastreio do rosto não manda mais nada ao Google. Só o modelo do rosto é baixado.",
+        "Avisos de atualização mais claros: cada um diz o que aconteceu e o que fazer em seguida."
       ],
       "en": [
-        "The installer now starts by asking your language, and the app opens in it.",
-        "Already installed? The installer offers Repair, Clean install (erases settings and login, keeps your characters and projects) and Uninstall.",
-        "Updates are now signed: the app only downloads a new version if it is sure it comes from 7ZONE."
+        "Face tracking no longer sends anything to Google. Only the face model is downloaded.",
+        "Clearer update messages: each one says what happened and what to do next."
       ]
     }
   },
