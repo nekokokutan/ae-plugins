@@ -175,32 +175,26 @@
     }
   },
   "widget": {
-    "version": "1.5.0",
-    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.5.0/Nowbar-1.5.0.exe",
-    "sha256": "b38d2852b76c089f400c41194e5e41f5fa8e67b8c846150509bb18fe8452f0d0",
+    "version": "1.5.1",
+    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.5.1/Nowbar-1.5.1.exe",
+    "sha256": "2244900f16b4ebf9d673b084f9749689da0c9a2738a9a0fbe507c9c00c291197",
     "sig_key": "k1",
-    "sig": "zcL5OU0jv2rTsspL3ZferCSD4SZxWIX7YO7nVMPHLBbKQQJYoUTZIg2k9UldhIDd/l1Xt6u94vyDMuTRELrQBw==",
+    "sig": "S/Z4Ik5fidLq5+k2rJmfSNP0KuaQyaAclwOuQ3ZGzwHIDsTQSFnwF3J9veUynReJjyq/i+vwO5ML1wsT+TpoDQ==",
     "notes": "",
     "changes": {
       "pt": [
-        "O botão de atualizar agora vira a barra de progresso. Você continua usando, e o Nowbar reabre sozinho.",
-        "Agora dá para instalar o Nowbar, com atalho no menu Iniciar e sem pedir administrador. Usar o .exe sem instalar continua valendo.",
-        "Reparar, instalação limpa e desinstalar, em Ajustes ou nos Aplicativos instalados do Windows. Antes, ele lista o que sai e o que fica.",
-        "Pare o mouse numa opção, ou segure o clique, e um aviso curto explica o que ela faz.",
-        "Atualização mais segura: o Nowbar só aceita versão nova assinada por nós.",
-        "O instalador pergunta o idioma primeiro, e o Nowbar já abre no escolhido.",
-        "Trocar de aba ficou mais suave: a página abre no clique, e o marcador desliza até ela.",
-        "Seus perfis estão mais seguros: um arquivo de ajustes danificado é guardado em cópia, em vez de ser trocado por um vazio."
+        "Encerrar pelo ícone perto do relógio agora pergunta uma vez só. Antes eram duas perguntas seguidas, e parecia que o Nowbar não fechava.",
+        "A pergunta virou uma janela pequena no estilo do Nowbar, sempre na frente. Enter encerra e Esc cancela.",
+        "Se algo travar na hora de encerrar, o Nowbar fecha mesmo assim em até 3 segundos.",
+        "Atualizar sem perguntar voltou a vir ligado. Dá para desligar em Ajustes, e continua não rodando durante live ou gravação.",
+        "Depois de atualizar, o Nowbar não abre mais a janela sozinho se estava só perto do relógio."
       ],
       "en": [
-        "The update button now fills up while the new version downloads. You keep using Nowbar, and it reopens on its own.",
-        "You can now install Nowbar, with a Start menu shortcut and no administrator needed. Using the .exe without installing still works.",
-        "Repair, clean install and uninstall, in Settings or in Windows' Installed apps. It lists what goes and what stays first.",
-        "Rest the mouse on an option, or hold the click, and a short note explains what it does.",
-        "Safer updates: Nowbar only accepts a new version signed by us.",
-        "The installer asks for the language first, and Nowbar opens in the one you pick.",
-        "Switching tabs is smoother: the page opens on the click, and the marker slides to it.",
-        "Your profiles are safer: a damaged settings file is kept as a copy instead of being replaced by a blank one."
+        "Quitting from the icon near the clock now asks once. It used to ask twice, so it looked like Nowbar would not close.",
+        "The question is now a small window in Nowbar's own look and stays on top. Enter quits, Esc cancels.",
+        "If something gets stuck while quitting, Nowbar now closes in up to 3 seconds anyway.",
+        "Update without asking is on again. You can turn it off in Settings, and it still never runs during a live or a recording.",
+        "After an update, Nowbar no longer opens its window if it was only near the clock."
       ]
     }
   },
