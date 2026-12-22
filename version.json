@@ -1,32 +1,26 @@
 {
   "schema": 1,
   "plugins": {
-    "version": "1.1.0",
-    "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.1.0/7ZONE-Plugins-Setup.exe",
-    "sha256": "b69609f960fd93159cd0694f27237c9f2da510e85712dfc05ee9dcf2cbdef2ce",
+    "version": "1.2.0",
+    "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.2.0/7ZONE-Plugins-Setup.exe",
+    "sha256": "1f12f8038318ae02906c52812f951d8b5536c082f362fc16ff6a332399148360",
     "sig_key": "k1",
-    "sig": "irTETp4HFRoVUZ7xS2e5kq+c9vBVXd768tn5r4lz7ynngkl67EZLJ9wI7rhvLgJU5fizpqzTPjXY7SmhWMx3Cw==",
+    "sig": "GxsHw5RT5lndt8GZ9j91nXjpB05lPpWOcSCJKgHtaLcYg+SDe8lkt9ppQLJYsOcP9Y52OB3VWawCqUSduMHmDA==",
     "notes": "",
     "changes": {
       "pt": [
-        "O instalador pergunta primeiro português ou inglês, e os plug-ins abrem nesse idioma.",
-        "Janelas novas de licença, Sobre e instalação, mais fáceis de ler.",
-        "Botão Buscar atualizações no Sobre e aviso com o que mudou.",
-        "A atualização pergunta antes. Se quiser automática, ligue na janela de ativação.",
-        "A atualização mostra o progresso e se instala quando você fecha o After Effects.",
-        "Instalador com Reparar, Instalação limpa e Desinstalar.",
-        "As atualizações agora têm a assinatura conferida.",
-        "Correções no instalador e na ativação. Os efeitos em si não mudaram."
+        "Instalador novo, mais simples. Em Reparar, você escolhe quais plug-ins ficam e quais saem.",
+        "As atualizações agora são automáticas, também para quem já usava: baixam e se instalam quando você fecha o After Effects. Dá para desligar no Sobre.",
+        "O Sobre mostra os nossos outros apps.",
+        "O 7Liquid agora mostra o número do pacote, 1.2.0. Antes dizia 1.4.0. É o mesmo plug-in, nada foi tirado.",
+        "Os efeitos em si não mudaram."
       ],
       "en": [
-        "The installer asks Portuguese or English first, and the plug-ins open in that language.",
-        "New license, About and installer windows, easier to read.",
-        "A Check for updates button in About, and a notice with what changed.",
-        "Updates ask first. If you want them automatic, turn it on in the activation window.",
-        "Updates show their progress and install when you close After Effects.",
-        "Installer with Repair, Clean install and Uninstall.",
-        "Updates now have their signature checked.",
-        "Installer and activation fixes. The effects themselves did not change."
+        "New, simpler installer. In Repair, you choose which plug-ins stay and which go.",
+        "Updates are now automatic, also if you already had the plug-ins: they download and install when you close After Effects. You can turn this off in About.",
+        "About now shows our other apps.",
+        "7Liquid now shows the package version, 1.2.0. It used to say 1.4.0. It is the same plug-in, with nothing removed.",
+        "The effects themselves did not change."
       ]
     }
   },

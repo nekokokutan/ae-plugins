@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 (2026-12-22)
+
+- New, simpler installer. In Repair, you choose which plug-ins stay and which go.
+- Updates are now automatic, also if you already had the plug-ins: they download and install when you close After Effects. You can turn this off in About.
+- About now shows our other apps.
+- 7Liquid now shows the package version, 1.2.0. It used to say 1.4.0. It is the same plug-in, with nothing removed.
+- The effects themselves did not change.
+
 ## 1.1.0 (2026-12-21)
 
 - The installer asks Portuguese or English first, and the plug-ins open in that language.

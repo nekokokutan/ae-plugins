@@ -71,14 +71,14 @@ A license works on one PC at a time. Activate it on a new PC and it moves there.
 3. Open After Effects, select a layer and go to **Effect → 7ZONE**. All the plug-ins are there.
 4. Bought a license? Click the activate button in the plug-in's settings (Effect Controls) and paste the key from your Gumroad purchase.
 
-Want them gone? Run the same installer and choose **Uninstall**. It also has **Repair** and **Clean install**.
+Want them gone? Run the same installer and choose **Uninstall**. It also has **Repair**, where you choose which plug-ins stay, and **Clean install**.
 
 ## ✦ Is it safe?
 
 - **Who makes it:** Neko_Kokutan, under the name 7ZONE. The plug-ins are closed source, so this page has the installer but not the code.
 - **Your work stays on your PC:** the plug-ins don't upload your projects, footage or renders.
 - **When it goes online:** to look for updates here on GitHub, and to activate and re-check your license with the 7ZONE server (your key, your PC's name and an ID for that PC). Once activated, you can work offline for up to 3 days at a time.
-- **Updates:** when a new version is out, a window shows what changed and asks first. It downloads while you work and installs when you close After Effects. You can also use **Check for updates** in **About**. The file only runs if our signature and its SHA-256 (the file's fingerprint) match. Prefer it automatic? Turn it on in the activation window. The signature check uses [Monocypher](https://monocypher.org).
+- **Updates:** they are automatic. A new version downloads while you work and installs when you close After Effects. Windows still asks you to allow it. Prefer to be asked first? Turn off **Update automatically** in **About** or in the activation window. You can also use **Check for updates** in **About**. The file only runs if our signature and its SHA-256 (the file's fingerprint) match. The signature check uses [Monocypher](https://monocypher.org).
 - **Your data:** what each app keeps, what goes online and how to delete it, in plain words, is in [Privacy](PRIVACY.md#after-effects-plug-ins).
 
 > [!CAUTION]
@@ -105,6 +105,6 @@ Found a bug? Got an idea for the plug-ins? Need a hand? Tell us on the **[7ZONE 
 
 ---
 
-What changed in each version: [CHANGELOG](CHANGELOG.md).
+What changed in each version: [CHANGELOG](CHANGELOG.md). License: [Terms of Use](TERMS.pdf).
 
 © 7ZONE. All rights reserved.
