@@ -5,18 +5,28 @@
 <p align="center">Hair swings, flags wave and water splashes on their own, so you don't animate every frame by hand.<br>They follow your comp's own camera and 3D lights. No external 3D app.</p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="media/download.png" alt="Download the plug-ins" width="380"></a>
+  <a href="../../releases/latest"><img src="media/download-trial.png" alt="Download the free trial: all 5 plug-ins, watermark on the render" width="440"></a>
 </p>
 
-<p align="center"><b>Free trial of all 5, no key needed</b> (watermark on the render) · Windows · After Effects 2024 / 2025</p>
+<p align="center"><b>Windows · After Effects 2024 or 2025</b> · every control unlocked in the trial, no key needed</p>
 
 <p align="center"><b>✦ New in 1.2:</b> a simpler installer that lets you pick which plug-ins stay. Updates install themselves when you close After Effects. 1.2.1 makes the installer safer, so <b>use the latest one</b>.</p>
 
-<p align="center"><sub>Windows showed a warning? <a href="#-is-it-safe">It's not a virus, here's why</a>.</sub></p>
+<p align="center"><sub>Windows may show a blue "protected your PC" screen, because the installer has no paid signature yet.<br>Click <b>More info → Run anyway</b>, or <a href="#-is-it-safe">check the file first</a>.</sub></p>
 
 <p align="center"><a href="https://nekokokutan.gumroad.com/l/7zone_plugins_ae">Buy a license (prices on Gumroad)</a> · <a href="../../releases/latest">All downloads</a> · <a href="https://github.com/nekokokutan/nexus">Nexus, our free After Effects panel</a></p>
 
 ---
+
+## ✦ Which one do you need?
+
+| Plug-in | Use it to | Good for |
+|---|---|---|
+| **[7PhysX](#-7physx-hair-tails-and-capes-that-move-on-their-own)** | make parts swing and collide by themselves | hair, tails, ears, capes, props |
+| **[7Poly](#-7poly-bend-flat-art-in-real-3d)** | bend a flat layer in 3D | flags, cloth, turning a face |
+| **[7Lume](#-7lume-light-up-flat-drawings)** | light a drawing with 3D lights | shadows, shine, rim light |
+| **[7Flux](#-7flux-particles-in-true-3d)** | fill the scene with particles | snow, fireflies, embers, clouds, trails |
+| **[7Liquid](#-7liquid-real-liquid-inside-a-layer)** | pour liquid inside a layer | glasses, logos, slime, lava |
 
 ## ✦ 7PhysX: hair, tails and capes that move on their own
 
@@ -89,6 +99,16 @@ In a plug-in's **About**, you'll also find our other apps and the license terms.
 > **Windows may say this app could be a virus. It isn't.** The installer just doesn't have a paid Windows signature yet, so SmartScreen shows a blue "Windows protected your PC" screen.
 >
 > To open it, click **More info → Run anyway**. Want to check your file first? Its SHA-256 is next to the download on the [release page](../../releases/latest). In PowerShell, run `Get-FileHash` on the file and compare.
+
+<details>
+<summary><b>🇧🇷 Em português</b></summary>
+<br>
+
+São cinco plug-ins para o After Effects 2024 e 2025: **7PhysX** (física), **7Poly** (3D), **7Lume** (luz), **7Flux** (partículas) e **7Liquid** (líquido). O teste grátis tem tudo liberado, sem chave, com marca d'água no render. Todos têm português.
+
+**[Baixar o teste](../../releases/latest)** · **[Comprar a licença](https://nekokokutan.gumroad.com/l/7zone_plugins_ae)**
+
+</details>
 
 ## ✦ Come say hi
 
