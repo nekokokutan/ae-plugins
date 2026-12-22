@@ -63,42 +63,46 @@
     }
   },
   "rittomi": {
-    "version": "0.1.3",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.3/Rittomi-Live-Setup-0.1.3.exe",
-    "sha256": "6cf588f687b66000ab8af5e72850404a2ebc4bda99ad83d328ea89be3e070b17",
+    "version": "0.1.4",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.4/Rittomi-Live-Setup-0.1.4.exe",
+    "sha256": "e04f6f9e1066544c7013e42e9c614ffd4eda496e4dc9a7461f6023f657922193",
     "sig_key": "k1",
-    "sig": "Bs6yEiW/cjH2/59sS0h95H0YO+JS/00vMHnPQWJBlM8833yHhzC2aFVVf3VEVSCnZJ8aJzrwCXwlWQZPFr04AQ==",
+    "sig": "A7bj79s1AOq7P+4AbQE9urpydn9M0lHWt4n66cLG6H8EWey3NAeSeGkS6yyAF74UGlWW76C0T3qukH47wXsrBg==",
     "notes": "",
     "changes": {
       "pt": [
-        "A lista \"Pronto pra live\" voltou ao topo do painel: ela mostra os primeiros passos e marca cada um quando você faz. Para ver de novo, Ajustes ▸ Mostrar o guia.",
-        "\"Abrir com o Windows\" não se mistura mais com o do Rittomi Studio: cada app liga e desliga só o seu, e se os dois estiverem ligados, só um abre.",
-        "Conta 7ZONE: depois de muitos códigos errados, a janela de entrar diz \"Muitas tentativas\" (antes dizia que o código tinha vencido). O balão do canto da conta não some mais sozinho com o mouse parado em cima."
+        "Webcam: quando a câmera falha ao ligar de um jeito que antes passava em silêncio, o app tenta a câmera padrão ou avisa, em vez de ficar parado em \"Ligando\".",
+        "Chat da Twitch: um canal com o nome errado não fica mais em \"Conectando…\" para sempre. Depois de 15 segundos aparece um aviso para conferir o nome.",
+        "Com o app em inglês, o aviso de personagem feito numa versão mais nova (ao usar Abrir…) aparece em inglês.",
+        "Ao atualizar com outra janela aberta, o aviso diz o nome do programa que precisa ser fechado: Rittomi ou Rittomi Studio."
       ],
       "en": [
-        "The \"Ready to go live\" list is back at the top of the panel: it shows the first steps and checks each one off as you do it. To see it again, Settings ▸ Show the guide.",
-        "\"Start with Windows\" no longer gets mixed up with Rittomi Studio's: each app turns only its own on and off, and if both are on, only one opens.",
-        "7ZONE account: after too many wrong codes, the sign-in window says \"Too many tries\" (before, it said the code had expired). The account corner's balloon no longer disappears on its own while the mouse rests on it."
+        "Webcam: when the camera fails to start in a way that used to pass silently, the app now tries the default camera or tells you, instead of staying on \"Turning on\".",
+        "Twitch chat: a channel with a wrong name no longer stays on \"Connecting…\" forever. After 15 seconds a message asks you to check the name.",
+        "With the app in English, the message about a character made in a newer version (when using Open…) is now in English.",
+        "When updating with another window open, the message names the program that needs to close: Rittomi or Rittomi Studio."
       ]
     }
   },
   "rittomi_studio": {
-    "version": "0.1.3",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.3/Rittomi-Studio-Setup-0.1.3.exe",
-    "sha256": "b4af74274cc1a7ad48ed96d10d39d275877589f3d2d98fcb7f4de4a25fe37257",
+    "version": "0.1.4",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.4/Rittomi-Studio-Setup-0.1.4.exe",
+    "sha256": "05969f68b8e49be7b651765b0b5587f855491cf9dad6a139df48e988dde3d6e1",
     "sig_key": "k1",
-    "sig": "8pMZaoVf08d6vOsre11n2xZafDZsJ1nKibnvM+yWAIJwvmbxHaQf1mLPVoXyWHBEWJiOjXoNhW3kyc0p+oWuDQ==",
+    "sig": "BOxwgBLbaf+hx5+LD4Hq4Khdv7iijke+UiF8h4GXA0YI2HVBeSLS5Ip4wb7zfLlTmeOp4esQu4ojDM4IrcSkCA==",
     "notes": "",
     "changes": {
       "pt": [
-        "Ao abrir a cena de teste, um aviso oferece Testar (Espaço) para ver o personagem mexer como numa live.",
-        "\"Abrir com o Windows\" do modo ao vivo não se mistura mais com o do Rittomi: cada app liga e desliga só o seu. Se você já tinha ligado pelo Studio, ele continua ligado (ou desligado no Gerenciador de Tarefas, se você desligou lá).",
-        "Conta 7ZONE: depois de muitos códigos errados, a janela de entrar diz \"Muitas tentativas\" (antes dizia que o código tinha vencido). O balão do canto da conta não some mais sozinho com o mouse parado em cima."
+        "Webcam: quando a câmera falha ao ligar de um jeito que antes passava em silêncio, o app tenta a câmera padrão ou avisa, em vez de ficar parado em \"Ligando\".",
+        "Chat da Twitch: um canal com o nome errado não fica mais em \"Conectando…\" para sempre. Depois de 15 segundos aparece um aviso para conferir o nome.",
+        "Com o app em inglês, o aviso de personagem feito numa versão mais nova (ao usar Abrir…) aparece em inglês.",
+        "Ao atualizar com outra janela aberta, o aviso diz o nome do programa que precisa ser fechado: Rittomi ou Rittomi Studio."
       ],
       "en": [
-        "When you open the test scene, a message offers Test (Space) to see the character move like on a live.",
-        "The live mode's \"Start with Windows\" no longer gets mixed up with Rittomi's: each app turns only its own on and off. If you had turned it on from the Studio, it stays on (or off in Task Manager, if you turned it off there).",
-        "7ZONE account: after too many wrong codes, the sign-in window says \"Too many tries\" (before, it said the code had expired). The account corner's balloon no longer disappears on its own while the mouse rests on it."
+        "Webcam: when the camera fails to start in a way that used to pass silently, the app now tries the default camera or tells you, instead of staying on \"Turning on\".",
+        "Twitch chat: a channel with a wrong name no longer stays on \"Connecting…\" forever. After 15 seconds a message asks you to check the name.",
+        "With the app in English, the message about a character made in a newer version (when using Open…) is now in English.",
+        "When updating with another window open, the message names the program that needs to close: Rittomi or Rittomi Studio."
       ]
     }
   },
