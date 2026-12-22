@@ -79,6 +79,7 @@ Want them gone? Run the same installer and choose **Uninstall**. It also has **R
 - **Your work stays on your PC:** the plug-ins don't upload your projects, footage or renders.
 - **When it goes online:** to look for updates here on GitHub, and to activate and re-check your license with the 7ZONE server (your key, your PC's name and an ID for that PC). Once activated, you can work offline for up to 3 days at a time.
 - **Updates:** when a new version is out, a window shows what changed and asks first. It downloads while you work and installs when you close After Effects. You can also use **Check for updates** in **About**. The file only runs if our signature and its SHA-256 (the file's fingerprint) match. Prefer it automatic? Turn it on in the activation window. The signature check uses [Monocypher](https://monocypher.org).
+- **Your data:** what each app keeps, what goes online and how to delete it, in plain words, is in [Privacy](PRIVACY.md#after-effects-plug-ins).
 
 > [!CAUTION]
 > **Windows may say this app could be a virus. It isn't.** The installer just doesn't have a paid Windows signature yet, so SmartScreen shows a blue "Windows protected your PC" screen.
