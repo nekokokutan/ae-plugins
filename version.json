@@ -119,14 +119,15 @@
     }
   },
   "widget": {
-    "version": "1.9.1",
-    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.9.1/Nowbar-1.9.1.exe",
-    "sha256": "a980b6b40807aead90b06a5bef8bbffec12eaac2e70fb1a7f7d710df0bce34a3",
+    "version": "1.9.2",
+    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.9.2/Nowbar-1.9.2.exe",
+    "sha256": "6ea8ee1b9827e9825d908dccc961481e165946a115585f1a43c52f6808907c5d",
     "sig_key": "k1",
-    "sig": "NdRac3Bhr4wiruH+C9WfDhm3fHFYwt2yIwRYh9EszMaOYhLH2XYjhFvlj8beTS64j2C7u4pw2qEiyDMBUqPgCw==",
+    "sig": "ceYLMeodDjgqMXg8gRmQ9wtmLHDT//BLlt4izaHn6mzg2CHxgC/Fe7AvP7wakN0yec7T7fDGP3dh9gopyyS6CQ==",
     "notes": "",
     "changes": {
       "en": [
+        "Security: Nowbar only loads Windows files from Windows itself, never a file left next to it.",
         "Signing out, deleting the account or starting over now asks for a real confirmation. It expires in 5 seconds, and a double click doesn't count.",
         "Signing out tells you that coming back needs your recovery code.",
         "Lost your recovery code? The sign-in window now sends you to the right place.",
@@ -134,6 +135,7 @@
         "No more question about bringing settings back when there was nothing to bring."
       ],
       "pt": [
+        "Segurança: o Nowbar só carrega arquivos do Windows vindos do próprio Windows, nunca um arquivo deixado ao lado dele.",
         "Sair, apagar a conta ou começar do zero agora pede uma confirmação de verdade. Ela vence em 5 segundos, e clique duplo não conta.",
         "Sair avisa que a volta pede o seu código de recuperação.",
         "Perdeu o código de recuperação? A janela de entrar agora manda você ao lugar certo.",
