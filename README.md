@@ -5,10 +5,10 @@
 <p align="center">Hair swings, flags wave and water splashes on their own, so you don't animate every frame by hand.<br>They follow your comp's own camera and 3D lights. No external 3D app.</p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="media/download-trial.png" alt="Download the free trial: all 5 plug-ins, watermark on the render" width="440"></a>
+  <a href="../../releases/latest"><img src="media/download-trial-2.png" alt="Download the free trial: all 5 plug-ins, watermark on the render" width="440"></a>
 </p>
 
-<p align="center"><b>Windows · After Effects 2024 or 2025</b> · every control unlocked in the trial, no key needed</p>
+<p align="center"><b>Windows · After Effects 2024 or newer</b> · every control unlocked in the trial, no key needed</p>
 
 <p align="center"><b>✦ New in 1.2:</b> a simpler installer that lets you pick which plug-ins stay. Updates install themselves when you close After Effects. 1.2.1 makes the installer safer, so <b>use the latest one</b>.</p>
 
@@ -104,7 +104,7 @@ In a plug-in's **About**, you'll also find our other apps and the license terms.
 <summary><b>🇧🇷 Em português</b></summary>
 <br>
 
-São cinco plug-ins para o After Effects 2024 e 2025: **7PhysX** (física), **7Poly** (3D), **7Lume** (luz), **7Flux** (partículas) e **7Liquid** (líquido). O teste grátis tem tudo liberado, sem chave, com marca d'água no render. Todos têm português.
+São cinco plug-ins para o After Effects 2024 ou superior: **7PhysX** (física), **7Poly** (3D), **7Lume** (luz), **7Flux** (partículas) e **7Liquid** (líquido). O teste grátis tem tudo liberado, sem chave, com marca d'água no render. Todos têm português.
 
 **[Baixar o teste](../../releases/latest)** · **[Comprar a licença](https://nekokokutan.gumroad.com/l/7zone_plugins_ae)**
 
