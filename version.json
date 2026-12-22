@@ -71,50 +71,54 @@
     }
   },
   "rittomi": {
-    "version": "0.1.0",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.0/Rittomi-Live-Setup-0.1.0.exe",
-    "sha256": "c38fe6ea538fbaf6502c1b989f73010f5b23605cd9df40cdd186ee4920bebb66",
+    "version": "0.1.1",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.1/Rittomi-Live-Setup-0.1.1.exe",
+    "sha256": "2ac9905502f59f3da963dc8ffad28d0b7a434e5ea6bcc16daebedf21a2f11421",
     "sig_key": "k1",
-    "sig": "+GDnyG76f7Vll+YmHWugeYBnBMzf5hsxEpy0xS5HhQdhiHCG9inVL7vHRwieqQ2dTNI5ZXsIHcjNJvXOONLbAQ==",
+    "sig": "6Xdv+gjqB9i7HylQOyrxAxQfuBpXwgWbdCxVqWgQRfKOCHbg6jvcrN0BSLpx6rhZwGp0CB2mTQ2JAtf50jqtCg==",
     "notes": "",
     "changes": {
       "pt": [
-        "O rastreio do rosto funciona sem internet: o modelo do rosto agora vem junto com o app.",
-        "Explicações em todo lugar: pare o mouse em cima de uma opção, ou clique e segure, para ver o que ela faz. Esc fecha.",
-        "Olhos seguindo o mouse agora funcionam com a cabeça na webcam.",
-        "Nova seção \"Conheça nossos outros apps\", embaixo da versão.",
-        "O instalador confere a assinatura da 7ZONE antes de oferecer uma versão mais nova para baixar."
+        "Conta 7ZONE, se você quiser: entre pelo botão no fim da barra e seus ajustes vão junto para outro PC. Sem internet, o app abre igual.",
+        "\"Enviar feedback\" no balão da conta: mande ideias, problemas e elogios direto para a gente. Seu nome e seu e-mail não vão.",
+        "Instalador novo: escolha o idioma, e depois Reparar, Instalação limpa ou Desinstalar. Sua conta 7ZONE e seus projetos ficam.",
+        "Sem personagem aberto, o botão Ajustes aparece na barra, para trocar o idioma logo de cara.",
+        "A janela Chat e alertas ficou mais fácil de ler: o personagem atrás fica desfocado.",
+        "O balão do \"Pular\" nas boas-vindas não promete mais um guia que não existe."
       ],
       "en": [
-        "Face tracking works offline: the face model now comes with the app.",
-        "Explanations everywhere: rest the mouse on an option, or click and hold it, to see what it does. Esc closes it.",
-        "Eyes following the mouse now work with the head on the webcam.",
-        "New \"Our other apps\" section, below the version.",
-        "The installer checks the 7ZONE signature before offering a newer version to download."
+        "7ZONE account, if you want one: sign in from the button at the end of the bar and your settings come with you to another PC. Without internet, the app opens as usual.",
+        "\"Send feedback\" in the account bubble: send us ideas, problems and praise. Your name and email are not sent.",
+        "New installer: pick the language, then Repair, Clean install or Uninstall. Your 7ZONE account and your projects stay.",
+        "With no character open, the Settings button now shows in the bar, so you can change the language right away.",
+        "The Chat and alerts window is easier to read: the character behind it is now blurred.",
+        "The \"Skip\" tip on the welcome card no longer promises a guide that doesn't exist."
       ]
     }
   },
   "rittomi_studio": {
-    "version": "0.1.0",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.0/Rittomi-Studio-Setup-0.1.0.exe",
-    "sha256": "2013df8b40ab7ca5ee1b8c9758049a2ce6239f7b1e77f5dde1a513de1ed644c3",
+    "version": "0.1.1",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.1/Rittomi-Studio-Setup-0.1.1.exe",
+    "sha256": "ea552648a8959f3426d7b52eba4264f07be9c2bc0aabebc99a8535a00cc12b0e",
     "sig_key": "k1",
-    "sig": "Y4K5spDsAAknpqdLsmQ7kC1m3ZH521pwZeR8tD7lM8LA1eB2SOMmVfJsDe1TcxJf5HDb5/kpY2rIRWgtUK/oAA==",
+    "sig": "mMHvuCgKsssPbOIl6jNZnSyMyK7Pht8y/EIwrRyawK8kLkuBT5NCVUpUZ+TyNJs2f6nUezo2CR11+pEcOI1ECA==",
     "notes": "",
     "changes": {
       "pt": [
-        "O rastreio do rosto funciona sem internet: o modelo do rosto agora vem junto com o app.",
-        "Explicações em todo lugar: pare o mouse em cima de uma opção, ou clique e segure, para ver o que ela faz. Esc fecha.",
-        "Nova seção \"Conheça nossos outros apps\", embaixo da versão.",
-        "Nas Preferências, Tab passa pelas opções (antes ligava a edição de pontos no palco).",
-        "O instalador confere a assinatura da 7ZONE antes de oferecer uma versão mais nova para baixar."
+        "Conta 7ZONE, se você quiser: entre pelo botão no canto esquerdo do rodapé e seus ajustes vão junto para outro PC. Sem internet, o app abre igual. Os ajustes são os mesmos do Rittomi.",
+        "\"Enviar feedback\" no balão da conta e em \"O que mudou\": mande ideias, problemas e elogios direto para a gente. Seu nome e seu e-mail não vão.",
+        "Instalador novo: escolha o idioma, e depois Reparar, Instalação limpa ou Desinstalar. Sua conta 7ZONE e seus projetos ficam.",
+        "O atalho que o Studio cria para o Rittomi agora se chama Rittomi (antes \"Rittomi Cliente\"), sem ficar repetido.",
+        "Abrir um painel pelo menu Janela não esconde mais a Composição.",
+        "Em inglês, a cena de teste nova vem com as camadas em inglês."
       ],
       "en": [
-        "Face tracking works offline: the face model now comes with the app.",
-        "Explanations everywhere: rest the mouse on an option, or click and hold it, to see what it does. Esc closes it.",
-        "New \"Our other apps\" section, below the version.",
-        "In Preferences, Tab moves through the options (it used to turn on point editing on the stage).",
-        "The installer checks the 7ZONE signature before offering a newer version to download."
+        "7ZONE account, if you want one: sign in from the button in the left corner of the footer and your settings come with you to another PC. Without internet, the app opens as usual. Settings are shared with Rittomi.",
+        "\"Send feedback\" in the account bubble and in \"What's new\": send us ideas, problems and praise. Your name and email are not sent.",
+        "New installer: pick the language, then Repair, Clean install or Uninstall. Your 7ZONE account and your projects stay.",
+        "The shortcut the Studio creates for Rittomi is now called Rittomi (it used to be \"Rittomi Cliente\"), with no duplicates.",
+        "Opening a panel from the Window menu no longer hides the Composition.",
+        "In English, a new test scene comes with English layer names."
       ]
     }
   },
