@@ -119,28 +119,26 @@
     }
   },
   "widget": {
-    "version": "1.8.0",
-    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.8.0/Nowbar-1.8.0.exe",
-    "sha256": "245fe5677e70377dbfbeba49fa4f5983dfa38a950f44585d5566cec87cb95f0b",
+    "version": "1.8.1",
+    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.8.1/Nowbar-1.8.1.exe",
+    "sha256": "291a691420f88a633ded9ae2c4fdcdc2befea75bb67e51af5b43dd0c16f1c046",
     "sig_key": "k1",
-    "sig": "0oQO1UjDjR2zDJ86Pkz1HMbQery/8hRd8U5dBZZhtkRJ1H3Uljxqq+eoY7wlv330k6hv/h64ZkJjO25Nl53WBQ==",
+    "sig": "IuJEOjH3f98cmuPAhFB3IiVTRT2v4mQOtON/g0MMuC7EX1TMPaBXIORMIj2r63I3MMUIrLYClc7qsNtUoFlNBQ==",
     "notes": "",
     "changes": {
       "en": [
-        "Lyrics on the card, in time with the song. Turn them on in Text, or pick the new Lyrics layout.",
-        "Each word lights up as it is sung, when Liner knows the time of each word.",
-        "Lyrics come from Liner, on your own PC. Nowbar does not look for them online. Other players don't share theirs.",
-        "Lyrics early or late? Adjust the timing in Text, up to 3 seconds each way.",
-        "8 new layouts: Lyrics, Island, Cassette, Record, Photo, Ticket, Neon and Pixel.",
-        "The light theme with the cover as the background is easy to read now."
+        "New Send feedback button in Settings: an idea, a problem or praise, straight to our Discord.",
+        "Before you send, you see what goes along: the app, the version and the language. Your name and email don't go.",
+        "What's new now opens inside Nowbar, with a button to tell us what you think.",
+        "From 1.8.0: song lyrics from Liner, in time with the song.",
+        "From 1.8.0: 8 new layouts."
       ],
       "pt": [
-        "Letra da música na barra, junto com a voz. Ligue em Texto ou escolha o modelo novo Letra.",
-        "Cada palavra acende na hora em que é cantada, quando o Liner tem o tempo de cada uma.",
-        "A letra vem do Liner, no seu PC. O Nowbar não procura na internet. Os outros players não passam a letra.",
-        "Letra adiantada ou atrasada? Ajuste o tempo em Texto, até 3 segundos para cada lado.",
-        "8 modelos novos: Letra, Ilha, Fita, Disco, Foto, Ingresso, Neon e Pixel.",
-        "O tema claro com a capa no fundo agora dá para ler bem."
+        "Botão novo Enviar feedback em Ajustes: ideia, problema ou elogio, direto para o nosso Discord.",
+        "Antes de enviar, você vê o que vai junto: o app, a versão e o idioma. Seu nome e seu e-mail não vão.",
+        "O que mudou agora abre dentro da Nowbar, com um botão para contar o que você achou.",
+        "Da 1.8.0: letra da música que vem do Liner, junto com a voz.",
+        "Da 1.8.0: 8 modelos novos."
       ]
     }
   },
