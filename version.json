@@ -51,32 +51,22 @@
     }
   },
   "vigia": {
-    "version": "2.17.0",
-    "url": "https://github.com/nekokokutan/flare/releases/download/v2.17.0/Flare-Setup-2.17.0.exe",
-    "sha256": "1d374df8caadd187de417784ba8522cc60f887c5dd03b9738e8c70b57d6e1b77",
+    "version": "2.18.0",
+    "url": "https://github.com/nekokokutan/flare/releases/download/v2.18.0/Flare-Setup-2.18.0.exe",
+    "sha256": "1c6fd704f63f6a00fb0612f3fb8e707e2b1052540e186acfa0217a1af42d5d4c",
     "sig_key": "k1",
-    "sig": "z/OY/OLxIPLrYYijkzRZDv3eS6zu1QHlrzjuYPu12OsPsnKa6IIqNHfR9oUMvHeuOTlGJ1ia9qhICgsW20NEAQ==",
+    "sig": "qgYok3+IMiWrxjoLxdyXGYOen/cBntGOIhmw7Dq1CmO9c6nYZPmh+LNLu3OK+soHDT6DrgStanRaljZCqKBsCw==",
     "notes": "",
     "changes": {
-      "en": [
-        "7ZONE account, optional: your alerts, channels and options are saved and come back on any PC.",
-        "Sign in with a code sent to your email, no password. One sign-in works for all our apps on this PC.",
-        "Your settings are locked on your PC before they go up. Not even we can read them. Network logins never go.",
-        "Keep the recovery code it shows you: without it, or another signed-in PC, the saved copy can't be opened.",
-        "Using two PCs? Choose which one sends to Discord, so alerts don't arrive twice.",
-        "Small dialogs are now centered.",
-        "Our other apps are in Settings: rest the mouse on an icon to see what it does.",
-        "Prefer no account? Flare works the same without it."
-      ],
       "pt": [
-        "Conta 7ZONE, opcional: seus avisos, canais e opções ficam guardados e voltam em qualquer PC.",
-        "Entre com um código enviado ao seu e-mail, sem senha. Entrou uma vez, vale para todos os nossos apps neste PC.",
-        "Seus ajustes são trancados no seu PC antes de subir. Nem nós conseguimos ler. Os logins das redes nunca vão.",
-        "Guarde o código de recuperação que aparece: sem ele e sem outro PC conectado, a cópia não abre.",
-        "Usa dois PCs? Escolha qual deles manda para o Discord, para o aviso não chegar repetido.",
-        "As janelinhas agora ficam centralizadas.",
-        "Conheça nossos outros apps em Ajustes: pare o mouse num ícone para ver o que ele faz.",
-        "Prefere sem conta? O Flare funciona igual sem ela."
+        "Leve tudo para outro PC: em Ajustes, exporte seus avisos, canais e opções para um arquivo e importe onde quiser. Os logins das redes não vão.",
+        "A prévia do aviso agora mostra o nome e a foto de um perfil seu.",
+        "Botão \"Enviar feedback\" em Sobre: mande ideias, problemas ou elogios direto para o nosso Discord, sem precisar de conta."
+      ],
+      "en": [
+        "Take it all to another PC: in Settings, export your alerts, channels and options to a file and import it anywhere. Network logins stay behind.",
+        "The sample alert now shows the name and photo of a profile you added.",
+        "\"Send feedback\" button in About: send ideas, problems or praise straight to our Discord, no account needed."
       ]
     }
   },
