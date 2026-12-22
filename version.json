@@ -71,40 +71,42 @@
     }
   },
   "rittomi": {
-    "version": "0.1.2",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.2/Rittomi-Live-Setup-0.1.2.exe",
-    "sha256": "a39fc86849f214be8ce7ad7aa1281b2fa1de4e9e7f449d87bda80ce1fc76efad",
+    "version": "0.1.3",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.3/Rittomi-Live-Setup-0.1.3.exe",
+    "sha256": "6cf588f687b66000ab8af5e72850404a2ebc4bda99ad83d328ea89be3e070b17",
     "sig_key": "k1",
-    "sig": "TuR6GegYf0NYDkaz1Daa2dml2HiLw8Z44AVa9/hwM4rxilvyDSwQ+NK0ccipiy/nkJd2BgX5y237hQL5554qBA==",
+    "sig": "Bs6yEiW/cjH2/59sS0h95H0YO+JS/00vMHnPQWJBlM8833yHhzC2aFVVf3VEVSCnZJ8aJzrwCXwlWQZPFr04AQ==",
     "notes": "",
     "changes": {
       "pt": [
-        "Trocar o idioma com o personagem de exemplo aberto não fecha mais o exemplo. Um personagem seu continua aberto.",
-        "Em inglês, os exemplos de doação e o chat de teste usam $. Uma doação de verdade mostra a moeda que veio da plataforma.",
-        "Os textos chamam o app de Rittomi, não mais de \"Cliente\"."
+        "A lista \"Pronto pra live\" voltou ao topo do painel: ela mostra os primeiros passos e marca cada um quando você faz. Para ver de novo, Ajustes ▸ Mostrar o guia.",
+        "\"Abrir com o Windows\" não se mistura mais com o do Rittomi Studio: cada app liga e desliga só o seu, e se os dois estiverem ligados, só um abre.",
+        "Conta 7ZONE: depois de muitos códigos errados, a janela de entrar diz \"Muitas tentativas\" (antes dizia que o código tinha vencido). O balão do canto da conta não some mais sozinho com o mouse parado em cima."
       ],
       "en": [
-        "Changing the language with the example character open no longer closes the example. Your own character stays open.",
-        "In English, donation examples and the test chat use $. A real donation shows the currency the platform sent.",
-        "The texts call the app Rittomi, no longer \"Client\"."
+        "The \"Ready to go live\" list is back at the top of the panel: it shows the first steps and checks each one off as you do it. To see it again, Settings ▸ Show the guide.",
+        "\"Start with Windows\" no longer gets mixed up with Rittomi Studio's: each app turns only its own on and off, and if both are on, only one opens.",
+        "7ZONE account: after too many wrong codes, the sign-in window says \"Too many tries\" (before, it said the code had expired). The account corner's balloon no longer disappears on its own while the mouse rests on it."
       ]
     }
   },
   "rittomi_studio": {
-    "version": "0.1.2",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.2/Rittomi-Studio-Setup-0.1.2.exe",
-    "sha256": "0edefdd9ee4b2d34aab2c04738c0f1d51f0f4cc65e37d2d95148c999bf58d8e9",
+    "version": "0.1.3",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.3/Rittomi-Studio-Setup-0.1.3.exe",
+    "sha256": "b4af74274cc1a7ad48ed96d10d39d275877589f3d2d98fcb7f4de4a25fe37257",
     "sig_key": "k1",
-    "sig": "cvkSXA5yl9f0llHJ0tmU1ZyAB0dTFz1QTo6qrAyt1PGItKhyOhFkt2UrUu/ICdbDWC8ZYPiV0nR4SpwLflT+AQ==",
+    "sig": "8pMZaoVf08d6vOsre11n2xZafDZsJ1nKibnvM+yWAIJwvmbxHaQf1mLPVoXyWHBEWJiOjXoNhW3kyc0p+oWuDQ==",
     "notes": "",
     "changes": {
       "pt": [
-        "Em inglês, os exemplos de doação e o teste de alertas usam $. Uma doação de verdade mostra a moeda que veio da plataforma.",
-        "Os textos e balões chamam o app ao vivo de Rittomi, não mais de \"Cliente\" (por exemplo, \"Ver no Rittomi\")."
+        "Ao abrir a cena de teste, um aviso oferece Testar (Espaço) para ver o personagem mexer como numa live.",
+        "\"Abrir com o Windows\" do modo ao vivo não se mistura mais com o do Rittomi: cada app liga e desliga só o seu. Se você já tinha ligado pelo Studio, ele continua ligado (ou desligado no Gerenciador de Tarefas, se você desligou lá).",
+        "Conta 7ZONE: depois de muitos códigos errados, a janela de entrar diz \"Muitas tentativas\" (antes dizia que o código tinha vencido). O balão do canto da conta não some mais sozinho com o mouse parado em cima."
       ],
       "en": [
-        "In English, donation examples and the alert test use $. A real donation shows the currency the platform sent.",
-        "Texts and tips call the live app Rittomi, no longer \"Client\" (for example, \"View in Rittomi\")."
+        "When you open the test scene, a message offers Test (Space) to see the character move like on a live.",
+        "The live mode's \"Start with Windows\" no longer gets mixed up with Rittomi's: each app turns only its own on and off. If you had turned it on from the Studio, it stays on (or off in Task Manager, if you turned it off there).",
+        "7ZONE account: after too many wrong codes, the sign-in window says \"Too many tries\" (before, it said the code had expired). The account corner's balloon no longer disappears on its own while the mouse rests on it."
       ]
     }
   },
