@@ -25,30 +25,20 @@
     }
   },
   "nexus": {
-    "version": "2.7.1",
-    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.7.1/7ZONE-Nexus-Setup.exe",
-    "sha256": "006ca6356117df75eb1e0fc8f6e82bd658280981d73164780ffef5af315934a7",
+    "version": "2.7.2",
+    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.7.2/7ZONE-Nexus-Setup.exe",
+    "sha256": "969bc7d5f1b10c181240f2630a67eaf8f3cd6ae52f78bee96acdea33c4317bec",
     "sig_key": "k1",
-    "sig": "x/mAC5/oLxDiiFFFo/hwY3cppZmtRHtcQDP8eZLXLS9OPC2Fs15FW4nhMTKsguDFXrEkxY+00cjT27NpqolBDg==",
+    "sig": "0qox21FoqzpB5h/6IVPaFOAd5g0M4DyybYT1PDlhwinc9BEqTtt/LtgnGnWcUeZknJCjXTR5YVj93VFLHml6DQ==",
     "notes": "",
     "changes": {
       "en": [
-        "Security: the installer only loads Windows files from Windows itself, never a file left next to it. Comes with plug-ins 1.2.1.",
-        "What's new now shows what is really new, with a button that takes you to each one.",
-        "The error report page lists everything that goes along: app versions, screen size, a random PC code and whether a plug-in license is active.",
-        "Signing out or deleting the account asks for a real confirmation. It expires in 5 seconds, and a double click doesn't count.",
-        "Signing out tells you that coming back needs your recovery code.",
-        "Lost your recovery code? The sign-in window now sends you to the right place.",
-        "Portuguese fixes: Light in 3D, Back in Parallax and Open in the time tracker had the wrong word."
+        "The setup guide now ends by showing how to get your first result in seconds.",
+        "Shortcut names in the guide now show in Portuguese."
       ],
       "pt": [
-        "Segurança: o instalador só carrega arquivos do Windows vindos do próprio Windows, nunca um arquivo deixado ao lado dele. Já vem com os plug-ins 1.2.1.",
-        "Novidades agora mostra o que é novo de verdade, com um botão que leva você a cada coisa.",
-        "A página dos relatos de erro lista tudo que vai junto: versões, tamanho da tela, um código sorteado do PC e se há licença de plug-in ativa.",
-        "Sair ou apagar a conta pede uma confirmação de verdade. Ela vence em 5 segundos, e clique duplo não conta.",
-        "Sair avisa que a volta pede o seu código de recuperação.",
-        "Perdeu o código de recuperação? A janela de entrar agora manda você ao lugar certo.",
-        "Traduções corrigidas: Luz na aba 3D, Fundo no Parallax e Aberto no contador de tempo."
+        "O guia de início agora termina mostrando como ter seu primeiro resultado em segundos.",
+        "Os nomes dos atalhos do guia aparecem em português."
       ]
     }
   },
