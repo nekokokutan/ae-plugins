@@ -33,7 +33,7 @@
 A real physics engine. Drop pins on your art and it moves with weight: hair, tails, ears, capes and props sway by themselves. It can bump into other shapes (colliders), sway with no motion at all, and close a Perfect Loop for stickers and emotes.
 
 <p><img src="media/7physx.gif" width="100%" alt="7PhysX: a character's layers react to movement, and fixed points stay in place"></p>
-<p><img src="media/7physx-2.gif" width="100%" alt="7PhysX: a hook swings like a pendulum, and strands collide with the ground"></p>
+<p><img src="media/7physx-2.gif" width="100%" alt="7PhysX: a hook swings like a pendulum, and a fish pushes seaweed aside as it swims"></p>
 
 ## ✦ 7Poly: bend flat art in real 3D
 
@@ -59,7 +59,7 @@ Fireflies, snow, embers, skies, clouds and light trails. Your camera can fly rig
 
 Fill a glass or a logo and slosh it with the layer's motion. Water, honey, milk, oil, slime, lava, paint or cartoon water.
 
-<p><img src="media/7liquid.gif" width="100%" alt="7Liquid: a tap filling a box with water, and a water gun splashing on shapes"></p>
+<p><img src="media/7liquid-2.gif" width="100%" alt="7Liquid: a tap filling a box with water, and a water gun splashing on shapes"></p>
 
 ---
 
