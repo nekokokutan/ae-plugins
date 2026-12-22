@@ -137,24 +137,20 @@
     }
   },
   "whisk": {
-    "version": "1.0.1",
-    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.0.1/Whisk-Setup-1.0.1.exe",
-    "sha256": "2dfcf60eef04fa92e468264c305e3e86242227bffb8a3245d4bea0a2828ba18f",
+    "version": "1.0.2",
+    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.0.2/Whisk-Setup-1.0.2.exe",
+    "sha256": "ffc727b9a54c0b75a927ee48526c287ad57c34e281d2498fc93621fd92389132",
     "sig_key": "k1",
-    "sig": "pr/x2wF+hTss7S9o3bqMS41mc9jQewMETVPQ08LDFmHyfOPefTxTc5vR0eiisHANFNgbwmKpI9KeGs+zi2iZDQ==",
+    "sig": "1iJ2otmJsOffMGDSr3l26OpU2t5KN9ZPp3ejPBV90GjqEMcz1BupIRF4CtSenL+MOoNeC5jdSfXLCCYfziN9AA==",
     "notes": "",
     "changes": {
       "pt": [
-        "Corrigido: a caixa \"powerMonitor is not defined\" abria sozinha a cada minuto.",
-        "Corrigido: \"Atualizar sozinho\" nunca funcionava na 1.0.0.",
-        "O aviso de baixo não passa mais da borda da janela.",
-        "O aviso \"Atualizado para\" aparece sempre depois de atualizar."
+        "\"Abrir junto com o Windows\" mostra o estado certo quando foi mudado no Gerenciador de Tarefas.",
+        "Os arquivos do app agora são conferidos toda vez que ele abre: arquivo alterado não roda."
       ],
       "en": [
-        "Fixed: a \"powerMonitor is not defined\" box opened on its own every minute.",
-        "Fixed: \"Update by itself\" never worked in 1.0.0.",
-        "The message at the bottom no longer goes past the edge of the window.",
-        "The \"Updated to\" message always appears after an update."
+        "\"Open with Windows\" shows the right state when it was changed in Task Manager.",
+        "The app files are now checked every time it opens, so a changed file does not run."
       ]
     }
   },
