@@ -69,46 +69,42 @@
     "notes": ""
   },
   "rittomi": {
-    "version": "0.0.6",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.6/Rittomi-Live-Setup-0.0.6.exe",
-    "sha256": "c76d2b5947b4b3415352b79f6f89e0c4b327fde071c3eb692b13ba2bd4c6c935",
+    "version": "0.0.7",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.7/Rittomi-Live-Setup-0.0.7.exe",
+    "sha256": "3c3810bdfcc8fc2716b57d21223a19171e876c39a4f30d19dd09b213e1ceda2f",
     "sig_key": "k1",
-    "sig": "GdcArBcual28DwFcRSz2tgiItCnTivzW61KcW7+ysBr+emjUQTdDe3dUurSfzvTj55nne79DGRnkOOzUl8JQBQ==",
+    "sig": "Q15n38rOnGMvDKw+JaAVrogvWFOwx4DF77dFMFyFQpcdOvccE6fvFd1oDmGJOXBhOHy3B+AH08YPmhyyBbEdCQ==",
     "notes": "",
     "changes": {
       "pt": [
-        "O aviso de versão nova agora é grande e conta o que mudou.",
-        "\"Buscar atualizações\" no ícone da bandeja confere na hora.",
-        "O aviso nunca aparece enquanto o OBS mostra o personagem. Ele espera terminar.",
-        "Nos Ajustes, \"O que mudou nesta versão\" abre esta lista quando você quiser."
+        "\"Atualizar agora\" faz tudo num clique: baixa, fecha, instala e abre o Rittomi de novo já atualizado, sem passar pelo instalador.",
+        "Se a instalação der errado, a versão que você tinha volta sozinha e continua funcionando.",
+        "Nunca atualiza com o OBS mostrando o personagem."
       ],
       "en": [
-        "The new version window is now big and tells you what changed.",
-        "\"Check for updates\" in the tray icon checks right away.",
-        "The window never shows up while OBS is showing your character. It waits until that ends.",
-        "In Settings, \"What changed in this version\" opens this list whenever you want."
+        "\"Update now\" does it all in one click: downloads, closes, installs and opens Rittomi again on the new version, no installer.",
+        "If the install goes wrong, the version you had comes back by itself and keeps working.",
+        "It never updates while OBS is showing your character."
       ]
     }
   },
   "rittomi_studio": {
-    "version": "0.0.6",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.6/Rittomi-Studio-Setup-0.0.6.exe",
-    "sha256": "76c34018a8552a9abf746bded42f1d6e44e4e9ca5ab28acc04562751f260d8df",
+    "version": "0.0.7",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.7/Rittomi-Studio-Setup-0.0.7.exe",
+    "sha256": "0a779441a24a2e639e46ff1fe1032d833d954881f2d5c37e4de38eb87eb4cdfd",
     "sig_key": "k1",
-    "sig": "HV3Dv6DatSQWz729edYQz1Q3P7TR0lePaG6KO8xtuU0S1BQJihVD3intpbflNLPMn0Ov4HQkrE7k6vlEXphwBw==",
+    "sig": "ao1JIZTbeTqZva35eNcN+OAvohiJGDiHLNldnMjEz+qq5NUqqN0Q3xl3zr5+dVWtiCJ/ByS/K2CEFBP34A9rAg==",
     "notes": "",
     "changes": {
       "pt": [
-        "O aviso de versão nova agora é grande e conta o que mudou.",
-        "\"Buscar atualizações\" no menu Editar confere na hora.",
-        "O aviso nunca aparece enquanto o OBS mostra o personagem. Ele espera terminar.",
-        "Em Preferências › Versão, \"O que mudou nesta versão\" abre esta lista quando você quiser."
+        "\"Atualizar agora\" faz tudo num clique: baixa, fecha, instala e abre o Studio de novo já atualizado, sem passar pelo instalador.",
+        "Se a instalação der errado, a versão que você tinha volta sozinha e continua funcionando.",
+        "Nunca atualiza com o OBS mostrando o personagem. Trabalho sem salvar? Ele pergunta antes de fechar."
       ],
       "en": [
-        "The new version window is now big and tells you what changed.",
-        "\"Check for updates\" in the Edit menu checks right away.",
-        "The window never shows up while OBS is showing your character. It waits until that ends.",
-        "In Preferences › Version, \"What changed in this version\" opens this list whenever you want."
+        "\"Update now\" does it all in one click: downloads, closes, installs and opens Studio again on the new version, no installer.",
+        "If the install goes wrong, the version you had comes back by itself and keeps working.",
+        "It never updates while OBS is showing your character. Unsaved work? It asks before closing."
       ]
     }
   },
