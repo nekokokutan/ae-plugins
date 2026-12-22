@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.1 (2026-12-22)
+
+- Security fix: the installer no longer runs a Nexus installer found in the same folder. To get Nexus, open its own installer.
+- The installer only uses files that belong to Windows, never the ones in the folder it is in.
+- Clean install now says that it also deletes the license on this PC.
+- If the new installer does not open, the message says what to do.
+- The effects themselves did not change.
+
 ## 1.2.0 (2026-12-22)
 
 - New, simpler installer. In Repair, you choose which plug-ins stay and which go.
