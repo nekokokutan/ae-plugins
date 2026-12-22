@@ -63,46 +63,46 @@
     }
   },
   "rittomi": {
-    "version": "0.1.4",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.4/Rittomi-Live-Setup-0.1.4.exe",
-    "sha256": "e04f6f9e1066544c7013e42e9c614ffd4eda496e4dc9a7461f6023f657922193",
+    "version": "0.1.5",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.5/Rittomi-Live-Setup-0.1.5.exe",
+    "sha256": "a8875d90d6df5e89961d8a72ecaba2bfc980937dab3bc3b30acac35909da923d",
     "sig_key": "k1",
-    "sig": "A7bj79s1AOq7P+4AbQE9urpydn9M0lHWt4n66cLG6H8EWey3NAeSeGkS6yyAF74UGlWW76C0T3qukH47wXsrBg==",
+    "sig": "oIM1aZgUe4gwQtAamZ2Z4a1GoPq4GbszS88lnikYz2IZzjFbaqxt6Zb/j6mKvG7YNmcpxJWzY5Y1tzuJfxPYDA==",
     "notes": "",
     "changes": {
       "pt": [
-        "Webcam: quando a câmera falha ao ligar de um jeito que antes passava em silêncio, o app tenta a câmera padrão ou avisa, em vez de ficar parado em \"Ligando\".",
-        "Chat da Twitch: um canal com o nome errado não fica mais em \"Conectando…\" para sempre. Depois de 15 segundos aparece um aviso para conferir o nome.",
-        "Com o app em inglês, o aviso de personagem feito numa versão mais nova (ao usar Abrir…) aparece em inglês.",
-        "Ao atualizar com outra janela aberta, o aviso diz o nome do programa que precisa ser fechado: Rittomi ou Rittomi Studio."
+        "Pastas com acento: com o app numa pasta com acento ou letras de outros alfabetos (por exemplo, quando o nome de usuário do Windows é João), a atualização pelo próprio app e o \"Abrir com o Windows\" funcionam, e \"Instalar em outra pasta\" instala na pasta certa.",
+        "Clicar fora de uma caixa, lista ou balão aberto fecha, também na faixa de cima da janela (onde se arrasta).",
+        "Conta 7ZONE: o canto diz \"Entrar ou criar conta\", e a janela explica que a conta é criada sozinha na primeira vez.",
+        "\"Conheça nossos outros apps\" abre a página de cada app no site da 7ZONE."
       ],
       "en": [
-        "Webcam: when the camera fails to start in a way that used to pass silently, the app now tries the default camera or tells you, instead of staying on \"Turning on\".",
-        "Twitch chat: a channel with a wrong name no longer stays on \"Connecting…\" forever. After 15 seconds a message asks you to check the name.",
-        "With the app in English, the message about a character made in a newer version (when using Open…) is now in English.",
-        "When updating with another window open, the message names the program that needs to close: Rittomi or Rittomi Studio."
+        "Folders with accents: with the app in a folder with accents or letters from other alphabets (for example, when the Windows user name is João), updating from the app and \"Start with Windows\" work, and \"Install in another folder\" installs in the right folder.",
+        "Clicking outside an open box, list or tooltip closes it, also on the top strip of the window (where you drag it).",
+        "7ZONE account: the corner says \"Sign in or sign up\", and the window explains that the account is created by itself the first time.",
+        "\"Our other apps\" opens each app's page on the 7ZONE site."
       ]
     }
   },
   "rittomi_studio": {
-    "version": "0.1.4",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.4/Rittomi-Studio-Setup-0.1.4.exe",
-    "sha256": "05969f68b8e49be7b651765b0b5587f855491cf9dad6a139df48e988dde3d6e1",
+    "version": "0.1.5",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.5/Rittomi-Studio-Setup-0.1.5.exe",
+    "sha256": "3e1bfeec597ec4358f9d50f9f26e969c54d2beb44abc191c38ab96e52444be54",
     "sig_key": "k1",
-    "sig": "BOxwgBLbaf+hx5+LD4Hq4Khdv7iijke+UiF8h4GXA0YI2HVBeSLS5Ip4wb7zfLlTmeOp4esQu4ojDM4IrcSkCA==",
+    "sig": "O1VFWhtY4cFyPd9u55cMVvCmXeriyRsFxhVDDXHakxgtU8nYBw/FJiUjd9cYy1Tr7siDg0IYqXO9PUU/lqOXDA==",
     "notes": "",
     "changes": {
       "pt": [
-        "Webcam: quando a câmera falha ao ligar de um jeito que antes passava em silêncio, o app tenta a câmera padrão ou avisa, em vez de ficar parado em \"Ligando\".",
-        "Chat da Twitch: um canal com o nome errado não fica mais em \"Conectando…\" para sempre. Depois de 15 segundos aparece um aviso para conferir o nome.",
-        "Com o app em inglês, o aviso de personagem feito numa versão mais nova (ao usar Abrir…) aparece em inglês.",
-        "Ao atualizar com outra janela aberta, o aviso diz o nome do programa que precisa ser fechado: Rittomi ou Rittomi Studio."
+        "Pastas com acento: com o app numa pasta com acento ou letras de outros alfabetos (por exemplo, quando o nome de usuário do Windows é João), a atualização pelo próprio app e o \"Abrir com o Windows\" funcionam, e \"Instalar em outra pasta\" instala na pasta certa.",
+        "Clicar fora de uma caixa, lista ou balão aberto fecha, também na faixa de cima da janela (onde se arrasta).",
+        "Conta 7ZONE: o canto diz \"Entrar ou criar conta\", e a janela explica que a conta é criada sozinha na primeira vez.",
+        "\"Conheça nossos outros apps\" abre a página de cada app no site da 7ZONE."
       ],
       "en": [
-        "Webcam: when the camera fails to start in a way that used to pass silently, the app now tries the default camera or tells you, instead of staying on \"Turning on\".",
-        "Twitch chat: a channel with a wrong name no longer stays on \"Connecting…\" forever. After 15 seconds a message asks you to check the name.",
-        "With the app in English, the message about a character made in a newer version (when using Open…) is now in English.",
-        "When updating with another window open, the message names the program that needs to close: Rittomi or Rittomi Studio."
+        "Folders with accents: with the app in a folder with accents or letters from other alphabets (for example, when the Windows user name is João), updating from the app and \"Start with Windows\" work, and \"Install in another folder\" installs in the right folder.",
+        "Clicking outside an open box, list or tooltip closes it, also on the top strip of the window (where you drag it).",
+        "7ZONE account: the corner says \"Sign in or sign up\", and the window explains that the account is created by itself the first time.",
+        "\"Our other apps\" opens each app's page on the 7ZONE site."
       ]
     }
   },
