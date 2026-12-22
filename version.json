@@ -55,22 +55,24 @@
     }
   },
   "vigia": {
-    "version": "2.18.0",
-    "url": "https://github.com/nekokokutan/flare/releases/download/v2.18.0/Flare-Setup-2.18.0.exe",
-    "sha256": "1c6fd704f63f6a00fb0612f3fb8e707e2b1052540e186acfa0217a1af42d5d4c",
+    "version": "2.18.1",
+    "url": "https://github.com/nekokokutan/flare/releases/download/v2.18.1/Flare-Setup-2.18.1.exe",
+    "sha256": "4793f675d51fdae4df5bf478941feeac6b7f1f05cf335eaa626a55dfd411894c",
     "sig_key": "k1",
-    "sig": "qgYok3+IMiWrxjoLxdyXGYOen/cBntGOIhmw7Dq1CmO9c6nYZPmh+LNLu3OK+soHDT6DrgStanRaljZCqKBsCw==",
+    "sig": "OeMsEqpAvNC2knHqyNJz3edumQyP4zJxXetKuBLYjJW9oc11t9ZCkEkTEo46M4aCgnLHo6+AIqwq56omYuwEBg==",
     "notes": "",
     "changes": {
       "pt": [
-        "Leve tudo para outro PC: em Ajustes, exporte seus avisos, canais e opções para um arquivo e importe onde quiser. Os logins das redes não vão.",
-        "A prévia do aviso agora mostra o nome e a foto de um perfil seu.",
-        "Botão \"Enviar feedback\" em Sobre: mande ideias, problemas ou elogios direto para o nosso Discord, sem precisar de conta."
+        "Instalador novo, igual ao dos nossos outros apps: mostra o andamento em %, oferece a versão mais nova e, se algo falhar, deixa tentar de novo.",
+        "Na janela pequena, voltaram o botão Testar dos canais e o aviso de Não perturbe ligado. O menu usa as mesmas explicações do resto do app.",
+        "Na primeira abertura aparece só a boas-vindas do Flare. A conta se oferece na próxima vez.",
+        "Na conta, apagar, sair e começar do zero pedem uma confirmação mais segura, e a janela acompanha a troca de idioma."
       ],
       "en": [
-        "Take it all to another PC: in Settings, export your alerts, channels and options to a file and import it anywhere. Network logins stay behind.",
-        "The sample alert now shows the name and photo of a profile you added.",
-        "\"Send feedback\" button in About: send ideas, problems or praise straight to our Discord, no account needed."
+        "New installer, the same as our other apps: shows progress in %, offers the newest version and, if something fails, lets you try again.",
+        "In a small window, the channel Test button and the Do Not Disturb status are back. The menu uses the same tooltips as the rest of the app.",
+        "The first time you open Flare, only its own welcome shows up. The account is offered next time.",
+        "In the account, deleting, signing out and starting over ask for a safer confirmation, and the window follows the language you pick."
       ]
     }
   },
