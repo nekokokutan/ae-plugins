@@ -77,40 +77,50 @@
     }
   },
   "rittomi": {
-    "version": "0.0.9",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.9/Rittomi-Live-Setup-0.0.9.exe",
-    "sha256": "48a8fc69ffdad2331d0eb4c3b596653cda88d7b1bcd60ad691fbcb613d44501d",
+    "version": "0.1.0",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.0/Rittomi-Live-Setup-0.1.0.exe",
+    "sha256": "c38fe6ea538fbaf6502c1b989f73010f5b23605cd9df40cdd186ee4920bebb66",
     "sig_key": "k1",
-    "sig": "JlhQiRp2o1UpNrbhXYwipPYJCJF/DclaR1CMn/8Fd4bisuuiIkOKYZELoABLiVWdqOz4nagTcl0oLArvfISbDw==",
+    "sig": "+GDnyG76f7Vll+YmHWugeYBnBMzf5hsxEpy0xS5HhQdhiHCG9inVL7vHRwieqQ2dTNI5ZXsIHcjNJvXOONLbAQ==",
     "notes": "",
     "changes": {
       "pt": [
-        "A webcam só liga quando você clica para usar. Quem já usa a webcam continua igual.",
-        "O rastreio do rosto não manda mais nada ao Google. Só o modelo do rosto é baixado.",
-        "Avisos de atualização mais claros: cada um diz o que aconteceu e o que fazer em seguida."
+        "O rastreio do rosto funciona sem internet: o modelo do rosto agora vem junto com o app.",
+        "Explicações em todo lugar: pare o mouse em cima de uma opção, ou clique e segure, para ver o que ela faz. Esc fecha.",
+        "Olhos seguindo o mouse agora funcionam com a cabeça na webcam.",
+        "Nova seção \"Conheça nossos outros apps\", embaixo da versão.",
+        "O instalador confere a assinatura da 7ZONE antes de oferecer uma versão mais nova para baixar."
       ],
       "en": [
-        "The webcam only turns on when you click to use it. If you already use it, nothing changes.",
-        "Face tracking no longer sends anything to Google. Only the face model is downloaded.",
-        "Clearer update messages: each one says what happened and what to do next."
+        "Face tracking works offline: the face model now comes with the app.",
+        "Explanations everywhere: rest the mouse on an option, or click and hold it, to see what it does. Esc closes it.",
+        "Eyes following the mouse now work with the head on the webcam.",
+        "New \"Our other apps\" section, below the version.",
+        "The installer checks the 7ZONE signature before offering a newer version to download."
       ]
     }
   },
   "rittomi_studio": {
-    "version": "0.0.9",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.0.9/Rittomi-Studio-Setup-0.0.9.exe",
-    "sha256": "3129108fece1cf11e205429f3a88b0b5f17fbd25aa4245bc10769c53e3173920",
+    "version": "0.1.0",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.0/Rittomi-Studio-Setup-0.1.0.exe",
+    "sha256": "2013df8b40ab7ca5ee1b8c9758049a2ce6239f7b1e77f5dde1a513de1ed644c3",
     "sig_key": "k1",
-    "sig": "12PY/SmqSfZ+fYvPhebCh0S6LjbI4rG8nS0PTWHc356AK+pN6JaNTjbMaGM04CB5VU+rEnwuC3UUHqjP5J51Ag==",
+    "sig": "Y4K5spDsAAknpqdLsmQ7kC1m3ZH521pwZeR8tD7lM8LA1eB2SOMmVfJsDe1TcxJf5HDb5/kpY2rIRWgtUK/oAA==",
     "notes": "",
     "changes": {
       "pt": [
-        "O rastreio do rosto não manda mais nada ao Google. Só o modelo do rosto é baixado.",
-        "Avisos de atualização mais claros: cada um diz o que aconteceu e o que fazer em seguida."
+        "O rastreio do rosto funciona sem internet: o modelo do rosto agora vem junto com o app.",
+        "Explicações em todo lugar: pare o mouse em cima de uma opção, ou clique e segure, para ver o que ela faz. Esc fecha.",
+        "Nova seção \"Conheça nossos outros apps\", embaixo da versão.",
+        "Nas Preferências, Tab passa pelas opções (antes ligava a edição de pontos no palco).",
+        "O instalador confere a assinatura da 7ZONE antes de oferecer uma versão mais nova para baixar."
       ],
       "en": [
-        "Face tracking no longer sends anything to Google. Only the face model is downloaded.",
-        "Clearer update messages: each one says what happened and what to do next."
+        "Face tracking works offline: the face model now comes with the app.",
+        "Explanations everywhere: rest the mouse on an option, or click and hold it, to see what it does. Esc closes it.",
+        "New \"Our other apps\" section, below the version.",
+        "In Preferences, Tab moves through the options (it used to turn on point editing on the stage).",
+        "The installer checks the 7ZONE signature before offering a newer version to download."
       ]
     }
   },
