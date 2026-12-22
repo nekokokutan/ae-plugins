@@ -143,22 +143,26 @@
     }
   },
   "whisk": {
-    "version": "1.1.0",
-    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.1.0/Whisk-Setup-1.1.0.exe",
-    "sha256": "c5f0fd5ee9812e508bbf57c2c1a140768393c7c9a0319e739e8a2a015453ccce",
+    "version": "1.2.0",
+    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.2.0/Whisk-Setup-1.2.0.exe",
+    "sha256": "c9921e0a8cdd76ad6b749e1550e612d3f80e42522f38a4e4c241dd4c407f5e7a",
     "sig_key": "k1",
-    "sig": "cn4kzLUwiNYQiCOdtugHitZ2JR8rZ7vjWwQUn3/bGLrJQ/j28U3/xMr1oQexncWGujrdff6TFtpp+Dud2mbEAQ==",
+    "sig": "N1r/9FwSj3JF4+8t9jToBGJODBeGtqQdCvPQrvAaaZqfulBk6H4GvVqHhRB8dA6mF/uO3CeSMpBeWmXAyUjVAA==",
     "notes": "",
     "changes": {
       "pt": [
-        "Conta 7ZONE (opcional): entre com um código enviado ao seu e-mail. Seus ajustes e a lista \"Fechar junto\" ficam salvos na conta, trancados antes de sair do seu PC.",
-        "Sem a conta, nada muda: tudo fica no seu PC.",
-        "Ajustes: uma linha nova com nossos outros apps."
+        "Modo jogo: quando um jogo abre em tela grande, o Whisk libera memória sozinho e fica quieto até o jogo fechar. Vem desligado; ligue em Ajustes.",
+        "\"Quem mais usa agora\" mostra o nome do programa, como Google Chrome, e junta as linhas repetidas.",
+        "Botão \"Enviar feedback\" em Ajustes: conte uma ideia, um erro ou um elogio sem sair do app.",
+        "Instalador novo: a mesma janela para instalar, reparar e desinstalar, em português ou inglês. Se algo der errado no meio, a versão anterior volta.",
+        "Depois de se atualizar, o app mostra o que mudou."
       ],
       "en": [
-        "7ZONE account (optional): sign in with a code sent to your email. Your settings and your \"Close along\" list are saved in your account, locked before they leave your PC.",
-        "Without the account, nothing changes: everything stays on your PC.",
-        "Settings: a new row with our other apps."
+        "Game mode: when a game opens in a large window, Whisk frees up memory by itself and stays quiet until the game closes. It comes turned off; turn it on in Settings.",
+        "\"Using the most right now\" shows the name of the program, like Google Chrome, and joins repeated lines.",
+        "\"Send feedback\" button in Settings: tell us an idea, a bug or something you liked without leaving the app.",
+        "New installer: one window to install, repair and uninstall, in English or Portuguese. If something goes wrong halfway, the previous version comes back.",
+        "After an update, the app shows what changed."
       ]
     }
   },
