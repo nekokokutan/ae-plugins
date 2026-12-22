@@ -141,5 +141,23 @@
         "Your profiles are safer: a damaged settings file is kept as a copy instead of being replaced by a blank one."
       ]
     }
+  },
+  "whisk": {
+    "version": "1.0.0",
+    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.0.0/Whisk-Setup-1.0.0.exe",
+    "sha256": "c2aeb31b326120e929ed65e75a21e10e38c243d72f55a62f27f62424695695fe",
+    "sig_key": "k1",
+    "sig": "9ZHic978af5ohFc8cJuG0FIoSheiBR4sDe/WK1Wjbg/gvW85tfnbUjZE3gpYSMHWSEb3UAQp8PGbsW3qkhF4Cg==",
+    "notes": "",
+    "changes": {
+      "pt": [
+        "Primeira versão: libera memória, limpa temporários e lixeira.",
+        "Mostra quanto da memória e do disco do Windows está em uso."
+      ],
+      "en": [
+        "First version: frees memory, cleans temporary files and the recycle bin.",
+        "Shows how much of the memory and the Windows disk is in use."
+      ]
+    }
   }
 }
