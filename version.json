@@ -143,20 +143,22 @@
     }
   },
   "whisk": {
-    "version": "1.0.2",
-    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.0.2/Whisk-Setup-1.0.2.exe",
-    "sha256": "ffc727b9a54c0b75a927ee48526c287ad57c34e281d2498fc93621fd92389132",
+    "version": "1.1.0",
+    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.1.0/Whisk-Setup-1.1.0.exe",
+    "sha256": "c5f0fd5ee9812e508bbf57c2c1a140768393c7c9a0319e739e8a2a015453ccce",
     "sig_key": "k1",
-    "sig": "1iJ2otmJsOffMGDSr3l26OpU2t5KN9ZPp3ejPBV90GjqEMcz1BupIRF4CtSenL+MOoNeC5jdSfXLCCYfziN9AA==",
+    "sig": "cn4kzLUwiNYQiCOdtugHitZ2JR8rZ7vjWwQUn3/bGLrJQ/j28U3/xMr1oQexncWGujrdff6TFtpp+Dud2mbEAQ==",
     "notes": "",
     "changes": {
       "pt": [
-        "\"Abrir junto com o Windows\" mostra o estado certo quando foi mudado no Gerenciador de Tarefas.",
-        "O código do app agora é conferido toda vez que ele abre: se foi alterado, o app não abre."
+        "Conta 7ZONE (opcional): entre com um código enviado ao seu e-mail. Seus ajustes e a lista \"Fechar junto\" ficam salvos na conta, trancados antes de sair do seu PC.",
+        "Sem a conta, nada muda: tudo fica no seu PC.",
+        "Ajustes: uma linha nova com nossos outros apps."
       ],
       "en": [
-        "\"Open with Windows\" shows the right state when it was changed in Task Manager.",
-        "The app code is now checked every time it opens: if it was changed, the app does not start."
+        "7ZONE account (optional): sign in with a code sent to your email. Your settings and your \"Close along\" list are saved in your account, locked before they leave your PC.",
+        "Without the account, nothing changes: everything stays on your PC.",
+        "Settings: a new row with our other apps."
       ]
     }
   },
