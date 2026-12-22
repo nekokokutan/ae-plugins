@@ -53,20 +53,22 @@
     }
   },
   "vigia": {
-    "version": "2.18.2",
-    "url": "https://github.com/nekokokutan/flare/releases/download/v2.18.2/Flare-Setup-2.18.2.exe",
-    "sha256": "ba7764cac00ac0761d9fa577e19fbdad75d71408794aa52cf1741864a48e8c76",
+    "version": "2.18.3",
+    "url": "https://github.com/nekokokutan/flare/releases/download/v2.18.3/Flare-Setup-2.18.3.exe",
+    "sha256": "dfee41bbec77138edf38d00aeea1eb93868ac6b4edc299362d448e7c511406bb",
     "sig_key": "k1",
-    "sig": "pjZ/yJUZ7fOpNtPpY9AC5Of6PJFa7ymCQ1rKZ+23GlFXZXamDj9rfEm2bpzJZoaIsPw9LJpAR4qZWHQlaW27Bw==",
+    "sig": "tCVxLVI5OjzuZznpnXscJKac38sfTLwoV8iVVcE7TxSGDQgjzrQfyl3TM+jXBLtdHkIb6hjpzrGwN0dPOQqnCA==",
     "notes": "",
     "changes": {
       "pt": [
-        "Mensagens mais claras quando falta o link do site ou do canal do Discord.",
-        "Com o aviso na tela desligado, os controles dele ficam apagados."
+        "Configurar ficou mais fácil: o passo a passo para pegar o link do canal do Discord e o ID de uma pessoa ou cargo aparece dentro do app, sem precisar abrir o site.",
+        "A tela de avisos vazia explica em uma frase o que o Flare faz.",
+        "Em Sobre, o Flare agora diz que é grátis e que o código fica visível para conferir, com a licença nova."
       ],
       "en": [
-        "Clearer messages when the site link or the Discord channel link is missing.",
-        "When the on-screen alert is off, its controls are dimmed."
+        "Easier setup: the steps to get a Discord channel link and the ID of a person or role now show inside the app, no need to open the website.",
+        "The empty alerts screen explains in one line what Flare does.",
+        "About now says Flare is free and its source is available to check, under the new license."
       ]
     }
   },
