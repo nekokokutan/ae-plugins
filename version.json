@@ -55,24 +55,20 @@
     }
   },
   "vigia": {
-    "version": "2.18.1",
-    "url": "https://github.com/nekokokutan/flare/releases/download/v2.18.1/Flare-Setup-2.18.1.exe",
-    "sha256": "4793f675d51fdae4df5bf478941feeac6b7f1f05cf335eaa626a55dfd411894c",
+    "version": "2.18.2",
+    "url": "https://github.com/nekokokutan/flare/releases/download/v2.18.2/Flare-Setup-2.18.2.exe",
+    "sha256": "ba7764cac00ac0761d9fa577e19fbdad75d71408794aa52cf1741864a48e8c76",
     "sig_key": "k1",
-    "sig": "OeMsEqpAvNC2knHqyNJz3edumQyP4zJxXetKuBLYjJW9oc11t9ZCkEkTEo46M4aCgnLHo6+AIqwq56omYuwEBg==",
+    "sig": "pjZ/yJUZ7fOpNtPpY9AC5Of6PJFa7ymCQ1rKZ+23GlFXZXamDj9rfEm2bpzJZoaIsPw9LJpAR4qZWHQlaW27Bw==",
     "notes": "",
     "changes": {
       "pt": [
-        "Instalador novo, igual ao dos nossos outros apps: mostra o andamento em %, oferece a versão mais nova e, se algo falhar, deixa tentar de novo.",
-        "Na janela pequena, voltaram o botão Testar dos canais e o aviso de Não perturbe ligado. O menu usa as mesmas explicações do resto do app.",
-        "Na primeira abertura aparece só a boas-vindas do Flare. A conta se oferece na próxima vez.",
-        "Na conta, apagar, sair e começar do zero pedem uma confirmação mais segura, e a janela acompanha a troca de idioma."
+        "Mensagens mais claras quando falta o link do site ou do canal do Discord.",
+        "Com o aviso na tela desligado, os controles dele ficam apagados."
       ],
       "en": [
-        "New installer, the same as our other apps: shows progress in %, offers the newest version and, if something fails, lets you try again.",
-        "In a small window, the channel Test button and the Do Not Disturb status are back. The menu uses the same tooltips as the rest of the app.",
-        "The first time you open Flare, only its own welcome shows up. The account is offered next time.",
-        "In the account, deleting, signing out and starting over ask for a safer confirmation, and the window follows the language you pick."
+        "Clearer messages when the site link or the Discord channel link is missing.",
+        "When the on-screen alert is off, its controls are dimmed."
       ]
     }
   },
