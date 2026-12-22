@@ -211,20 +211,20 @@
     }
   },
   "tikko": {
-    "version": "1.0.0",
-    "url": "https://github.com/nekokokutan/tikko/releases/download/v1.0.0/Tikko-Setup-1.0.0.exe",
-    "sha256": "95da74ab32d0a24e97c7de493a1e36fad16984d3ec9b79106f565029a86c513b",
+    "version": "1.0.1",
+    "url": "https://github.com/nekokokutan/tikko/releases/download/v1.0.1/Tikko-Setup-1.0.1.exe",
+    "sha256": "68061b3d53bc435d9ca7b30a25bd2f0f09952deec0ba6eef7e4a02d2c54a96d0",
     "sig_key": "k1",
-    "sig": "3Pv5ZMGFiPpZ2L0CuXg3kZIb7SThWk5Zy5XrHVPTmQhWQG0SwTdXvwaTGun47gaf5xLs5nehYOgf18wUStkXDQ==",
+    "sig": "lTWEU5iLkYiB+zM2thNP9cjbn7pNCq5sHL2uLvPE6cF3ebW0V2fH36SSDdiaMsaf2moi3ml2tF2ZOtyolAbWAA==",
     "notes": "",
     "changes": {
       "pt": [
-        "Primeira versão: conta o tempo em cada programa, ativo e ocioso.",
-        "Resumo da semana, do mês e do ano."
+        "Barrinha com os cantos um pouco menos arredondados.",
+        "O aviso de baixo não passa mais da borda da janela."
       ],
       "en": [
-        "First version: counts the time in each program, active and idle.",
-        "Summary of the week, month and year."
+        "The floating bar has slightly less rounded corners.",
+        "The message at the bottom no longer goes past the edge of the window."
       ]
     }
   }
