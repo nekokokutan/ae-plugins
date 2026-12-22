@@ -189,20 +189,24 @@
     }
   },
   "whisk": {
-    "version": "1.0.0",
-    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.0.0/Whisk-Setup-1.0.0.exe",
-    "sha256": "c2aeb31b326120e929ed65e75a21e10e38c243d72f55a62f27f62424695695fe",
+    "version": "1.0.1",
+    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.0.1/Whisk-Setup-1.0.1.exe",
+    "sha256": "2dfcf60eef04fa92e468264c305e3e86242227bffb8a3245d4bea0a2828ba18f",
     "sig_key": "k1",
-    "sig": "9ZHic978af5ohFc8cJuG0FIoSheiBR4sDe/WK1Wjbg/gvW85tfnbUjZE3gpYSMHWSEb3UAQp8PGbsW3qkhF4Cg==",
+    "sig": "pr/x2wF+hTss7S9o3bqMS41mc9jQewMETVPQ08LDFmHyfOPefTxTc5vR0eiisHANFNgbwmKpI9KeGs+zi2iZDQ==",
     "notes": "",
     "changes": {
       "pt": [
-        "Primeira versão: libera memória, limpa temporários e lixeira.",
-        "Mostra quanto da memória e do disco do Windows está em uso."
+        "Corrigido: a caixa \"powerMonitor is not defined\" abria sozinha a cada minuto.",
+        "Corrigido: \"Atualizar sozinho\" nunca funcionava na 1.0.0.",
+        "O aviso de baixo não passa mais da borda da janela.",
+        "O aviso \"Atualizado para\" aparece sempre depois de atualizar."
       ],
       "en": [
-        "First version: frees memory, cleans temporary files and the recycle bin.",
-        "Shows how much of the memory and the Windows disk is in use."
+        "Fixed: a \"powerMonitor is not defined\" box opened on its own every minute.",
+        "Fixed: \"Update by itself\" never worked in 1.0.0.",
+        "The message at the bottom no longer goes past the edge of the window.",
+        "The \"Updated to\" message always appears after an update."
       ]
     }
   },
