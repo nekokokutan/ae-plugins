@@ -67,18 +67,18 @@ A license works on one PC at a time. Activate it on a new PC and it moves there.
 ## ✦ Install
 
 1. Download `7ZONE-Plugins-Setup.exe` from **[Releases](../../releases/latest)**.
-2. Close After Effects and run it. Pick your language first. It finds your After Effects by itself, just pick the plug-ins you want and click **Install**.
+2. Close After Effects and run it. Pick Portuguese or English first, and the plug-ins open in that language. It finds your After Effects by itself, just pick the plug-ins you want and click **Install**.
 3. Open After Effects, select a layer and go to **Effect → 7ZONE**. All the plug-ins are there.
 4. Bought a license? Click the activate button in the plug-in's settings (Effect Controls) and paste the key from your Gumroad purchase.
 
-Want them gone? Run the same installer and choose **Uninstall**. It also has **Repair** and **Clean install**. In Portuguese or English.
+Want them gone? Run the same installer and choose **Uninstall**. It also has **Repair** and **Clean install**.
 
 ## ✦ Is it safe?
 
 - **Who makes it:** Neko_Kokutan, under the name 7ZONE. The plug-ins are closed source, so this page has the installer but not the code.
 - **Your work stays on your PC:** the plug-ins don't upload your projects, footage or renders.
 - **When it goes online:** to look for updates here on GitHub, and to activate and re-check your license with the 7ZONE server (your key, your PC's name and an ID for that PC). Once activated, you can work offline for up to 3 days at a time.
-- **Updates:** when a new version is out, a window shows what changed and asks first. The file only runs if our signature and its SHA-256 (the file's fingerprint) match. Prefer it automatic? Turn it on in the activation window. The signature check uses [Monocypher](https://monocypher.org).
+- **Updates:** when a new version is out, a window shows what changed and asks first. It downloads while you work and installs when you close After Effects. You can also use **Check for updates** in **About**. The file only runs if our signature and its SHA-256 (the file's fingerprint) match. Prefer it automatic? Turn it on in the activation window. The signature check uses [Monocypher](https://monocypher.org).
 
 > [!CAUTION]
 > **Windows may say this app could be a virus. It isn't.** The installer just doesn't have a paid Windows signature yet, so SmartScreen shows a blue "Windows protected your PC" screen.
