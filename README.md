@@ -10,7 +10,7 @@
 
 <p align="center"><b>Free trial of all 5, no key needed</b> (watermark on the render) · Windows · After Effects 2024 / 2025</p>
 
-<p align="center"><b>✦ New in 1.2:</b> a simpler installer that lets you pick which plug-ins stay. Updates install themselves when you close After Effects.</p>
+<p align="center"><b>✦ New in 1.2:</b> a simpler installer that lets you pick which plug-ins stay. Updates install themselves when you close After Effects. 1.2.1 makes the installer safer, so <b>use the latest one</b>.</p>
 
 <p align="center"><sub>Windows showed a warning? <a href="#-is-it-safe">It's not a virus, here's why</a>.</sub></p>
 
@@ -73,7 +73,7 @@ A license works on one PC at a time. Activate it on a new PC and it moves there.
 3. Open After Effects, select a layer and go to **Effect → 7ZONE**. All the plug-ins are there.
 4. Bought a license? Click the activate button in the plug-in's settings (Effect Controls) and paste the key from your Gumroad purchase.
 
-Want them gone? Run the same installer and choose **Uninstall**. It also has **Repair**, where you choose which plug-ins stay, and **Clean install**.
+Want them gone? Run the same installer and choose **Uninstall**. It also has **Repair**, where you choose which plug-ins stay, and **Clean install**, which also deletes the license on this PC (keep your key to activate again).
 
 In a plug-in's **About**, you'll also find our other apps and the license terms.
 
