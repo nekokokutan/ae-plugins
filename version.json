@@ -1,12 +1,34 @@
 {
   "schema": 1,
   "plugins": {
-    "version": "1.0.3",
-    "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.0.3/7ZONE-Plugins-Setup.exe",
-    "sha256": "09bfb49ff9d505fd4b85875337f9593790fbba9f5468c97014e75cc8411e1507",
+    "version": "1.1.0",
+    "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.1.0/7ZONE-Plugins-Setup.exe",
+    "sha256": "b69609f960fd93159cd0694f27237c9f2da510e85712dfc05ee9dcf2cbdef2ce",
     "sig_key": "k1",
-    "sig": "j0PmwVYtAEk6hSKjLsSvENnIWwsnbNrxBMxva6lTULsL2uXsygRtXl+RWg8NQwsjKZeMtahbfyd2lfLhUcmBDg==",
-    "notes": ""
+    "sig": "irTETp4HFRoVUZ7xS2e5kq+c9vBVXd768tn5r4lz7ynngkl67EZLJ9wI7rhvLgJU5fizpqzTPjXY7SmhWMx3Cw==",
+    "notes": "",
+    "changes": {
+      "pt": [
+        "O instalador pergunta primeiro português ou inglês, e os plug-ins abrem nesse idioma.",
+        "Janelas novas de licença, Sobre e instalação, mais fáceis de ler.",
+        "Botão Buscar atualizações no Sobre e aviso com o que mudou.",
+        "A atualização pergunta antes. Se quiser automática, ligue na janela de ativação.",
+        "A atualização mostra o progresso e se instala quando você fecha o After Effects.",
+        "Instalador com Reparar, Instalação limpa e Desinstalar.",
+        "As atualizações agora têm a assinatura conferida.",
+        "Correções no instalador e na ativação. Os efeitos em si não mudaram."
+      ],
+      "en": [
+        "The installer asks Portuguese or English first, and the plug-ins open in that language.",
+        "New license, About and installer windows, easier to read.",
+        "A Check for updates button in About, and a notice with what changed.",
+        "Updates ask first. If you want them automatic, turn it on in the activation window.",
+        "Updates show their progress and install when you close After Effects.",
+        "Installer with Repair, Clean install and Uninstall.",
+        "Updates now have their signature checked.",
+        "Installer and activation fixes. The effects themselves did not change."
+      ]
+    }
   },
   "nexus": {
     "version": "2.5.3",
