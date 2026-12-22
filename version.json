@@ -146,11 +146,11 @@
     "changes": {
       "pt": [
         "\"Abrir junto com o Windows\" mostra o estado certo quando foi mudado no Gerenciador de Tarefas.",
-        "Os arquivos do app agora são conferidos toda vez que ele abre: arquivo alterado não roda."
+        "O código do app agora é conferido toda vez que ele abre: se foi alterado, o app não abre."
       ],
       "en": [
         "\"Open with Windows\" shows the right state when it was changed in Task Manager.",
-        "The app files are now checked every time it opens, so a changed file does not run."
+        "The app code is now checked every time it opens: if it was changed, the app does not start."
       ]
     }
   },
