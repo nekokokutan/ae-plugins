@@ -119,28 +119,28 @@
     }
   },
   "widget": {
-    "version": "1.7.0",
-    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.7.0/Nowbar-1.7.0.exe",
-    "sha256": "2bcc1cec183bceee59e627e636acaeefb22a19ef6ac2272bed2ac87b9ddc3b58",
+    "version": "1.8.0",
+    "url": "https://github.com/nekokokutan/nowbar/releases/download/v1.8.0/Nowbar-1.8.0.exe",
+    "sha256": "245fe5677e70377dbfbeba49fa4f5983dfa38a950f44585d5566cec87cb95f0b",
     "sig_key": "k1",
-    "sig": "iZTYkIyHfRFpUu72CizebiGOyCBz1ske8A+K/D2p/ges/JWwYIfi0rFbnLMN596+GE+Jv9RtQSYcVHhGz0shBw==",
+    "sig": "0oQO1UjDjR2zDJ86Pkz1HMbQery/8hRd8U5dBZZhtkRJ1H3Uljxqq+eoY7wlv330k6hv/h64ZkJjO25Nl53WBQ==",
     "notes": "",
     "changes": {
       "en": [
-        "7ZONE account, optional: your profiles and settings are saved and come back on any PC.",
-        "Sign in with a code sent to your email, no password. One sign-in works for all our apps on this PC.",
-        "Your settings are locked on your PC before they go up. Not even we can read them.",
-        "Keep the recovery code it shows you: without it, or another signed-in PC, the saved copy can't be opened.",
-        "Your account is at the bottom left. Click the name or the picture to change it.",
-        "Prefer no account? Nowbar works the same without it."
+        "Lyrics on the card, in time with the song. Turn them on in Text, or pick the new Lyrics layout.",
+        "Each word lights up as it is sung, when Liner knows the time of each word.",
+        "Lyrics come from Liner, on your own PC. Nowbar does not look for them online. Other players don't share theirs.",
+        "Lyrics early or late? Adjust the timing in Text, up to 3 seconds each way.",
+        "8 new layouts: Lyrics, Island, Cassette, Record, Photo, Ticket, Neon and Pixel.",
+        "The light theme with the cover as the background is easy to read now."
       ],
       "pt": [
-        "Conta 7ZONE, opcional: seus perfis e ajustes ficam guardados e voltam em qualquer PC.",
-        "Entre com um código enviado ao seu e-mail, sem senha. Entrou uma vez, vale para todos os nossos apps neste PC.",
-        "Seus ajustes são trancados no seu PC antes de subir. Nem nós conseguimos ler.",
-        "Guarde o código de recuperação que aparece: sem ele e sem outro PC conectado, a cópia não abre.",
-        "Sua conta fica embaixo, à esquerda. Clique no nome ou na figura para trocar.",
-        "Prefere sem conta? A Nowbar funciona igual sem ela."
+        "Letra da música na barra, junto com a voz. Ligue em Texto ou escolha o modelo novo Letra.",
+        "Cada palavra acende na hora em que é cantada, quando o Liner tem o tempo de cada uma.",
+        "A letra vem do Liner, no seu PC. O Nowbar não procura na internet. Os outros players não passam a letra.",
+        "Letra adiantada ou atrasada? Ajuste o tempo em Texto, até 3 segundos para cada lado.",
+        "8 modelos novos: Letra, Ilha, Fita, Disco, Foto, Ingresso, Neon e Pixel.",
+        "O tema claro com a capa no fundo agora dá para ler bem."
       ]
     }
   },
