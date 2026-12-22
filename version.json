@@ -31,32 +31,22 @@
     }
   },
   "nexus": {
-    "version": "2.6.0",
-    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.6.0/7ZONE-Nexus-Setup.exe",
-    "sha256": "d9505c747281c3c5885d5dc4079d5fd4291e7386c1096fd1aa0209a2fcbb2962",
+    "version": "2.6.1",
+    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.6.1/7ZONE-Nexus-Setup.exe",
+    "sha256": "ae53f4d763f5bd40c223f93df3c036d46fede6b3a5c1ea8f74f6bece1b228cd8",
     "sig_key": "k1",
-    "sig": "e9KWJOPIiWqxcU4DyS5QK65nh1H3jwL7MFC1uQW24oWq9gSWTzUSRWIAgojQW/i7IedWhO7gFYt7FFQRoZq1BQ==",
+    "sig": "jtjWasA7M3Un88P9w7Um2kN73f39PpodSvk0RNdjVLarKBHvAZ1/W/59UlamdSFYrvw5U28OturuSpeh0COsDA==",
     "notes": "",
     "changes": {
-      "pt": [
-        "O instalador pergunta primeiro português ou inglês, e o painel abre nesse idioma.",
-        "A versão nova continua se instalando sozinha depois que você fecha o After Effects, nunca durante um render.",
-        "O download aparece no painel, com porcentagem.",
-        "Prefere ser perguntado? Desligue Atualizar sem perguntar em Configurações › Sobre, e uma janela mostra o que mudou.",
-        "Só instala atualização com a assinatura conferida. Se falhar, a sua versão fica e o painel diz o motivo.",
-        "Presets e paletas agora têm uma cópia de segurança, e a instalação limpa mantém os dois.",
-        "Português ou inglês em tudo. Buscar atualizações fica em Configurações › Sobre e no menu do painel.",
-        "Instalador novo: reparar, instalação limpa e desinstalar, também pelos Aplicativos instalados do Windows."
-      ],
       "en": [
-        "The installer asks Portuguese or English first, and the panel opens in that language.",
-        "New versions still install by themselves after you close After Effects, never during a render.",
-        "The download shows in the panel, with a percentage.",
-        "Want to be asked first? Turn off Update without asking in Settings › About, and a window shows what changed.",
-        "Only updates with a verified signature are installed. If one fails, your version stays and the panel says why.",
-        "Presets and palettes now have a backup copy, and a clean install keeps them.",
-        "Portuguese or English everywhere. Check for updates is in Settings › About and in the panel menu.",
-        "New installer: repair, clean install and uninstall, also from Windows' Installed apps."
+        "You can turn error reports off in Settings › Bugs and crashes.",
+        "Error reports now filter out the names of comps, layers and project files that After Effects writes in its messages.",
+        "The help, the guide and the installer now say exactly what stays on your PC and what leaves it."
+      ],
+      "pt": [
+        "Dá para desligar os relatos de erro em Configurações › Bugs e travamentos.",
+        "Os relatos de erro agora passam por um filtro que tira os nomes de comp, camada e projeto que o After Effects escreve nas mensagens.",
+        "A ajuda, o guia e o instalador agora dizem exatamente o que fica no seu PC e o que sai dele."
       ]
     }
   },
