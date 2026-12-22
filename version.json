@@ -31,12 +31,34 @@
     }
   },
   "nexus": {
-    "version": "2.5.3",
-    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.5.3/7ZONE-Nexus-Setup.exe",
-    "sha256": "8f6cfd7b2747ccdebe5b699ce831a5b99c52eecca2a7df4f02184e5a8d38e22d",
+    "version": "2.6.0",
+    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.6.0/7ZONE-Nexus-Setup.exe",
+    "sha256": "d9505c747281c3c5885d5dc4079d5fd4291e7386c1096fd1aa0209a2fcbb2962",
     "sig_key": "k1",
-    "sig": "jLQUU93ZdC0TccyyKG/EZwPEUEaXuuAdbGx1CLSIKxzRYjz4cEyIZhc5LDC/V/eMxr11cD6cBvgNmkWHMQTnAQ==",
-    "notes": ""
+    "sig": "e9KWJOPIiWqxcU4DyS5QK65nh1H3jwL7MFC1uQW24oWq9gSWTzUSRWIAgojQW/i7IedWhO7gFYt7FFQRoZq1BQ==",
+    "notes": "",
+    "changes": {
+      "pt": [
+        "O instalador pergunta primeiro português ou inglês, e o painel abre nesse idioma.",
+        "A versão nova continua se instalando sozinha depois que você fecha o After Effects, nunca durante um render.",
+        "O download aparece no painel, com porcentagem.",
+        "Prefere ser perguntado? Desligue Atualizar sem perguntar em Configurações › Sobre, e uma janela mostra o que mudou.",
+        "Só instala atualização com a assinatura conferida. Se falhar, a sua versão fica e o painel diz o motivo.",
+        "Presets e paletas agora têm uma cópia de segurança, e a instalação limpa mantém os dois.",
+        "Português ou inglês em tudo. Buscar atualizações fica em Configurações › Sobre e no menu do painel.",
+        "Instalador novo: reparar, instalação limpa e desinstalar, também pelos Aplicativos instalados do Windows."
+      ],
+      "en": [
+        "The installer asks Portuguese or English first, and the panel opens in that language.",
+        "New versions still install by themselves after you close After Effects, never during a render.",
+        "The download shows in the panel, with a percentage.",
+        "Want to be asked first? Turn off Update without asking in Settings › About, and a window shows what changed.",
+        "Only updates with a verified signature are installed. If one fails, your version stays and the panel says why.",
+        "Presets and palettes now have a backup copy, and a clean install keeps them.",
+        "Portuguese or English everywhere. Check for updates is in Settings › About and in the panel menu.",
+        "New installer: repair, clean install and uninstall, also from Windows' Installed apps."
+      ]
+    }
   },
   "vigia": {
     "version": "2.13.0",
