@@ -161,26 +161,24 @@
     }
   },
   "tikko": {
-    "version": "1.0.2",
-    "url": "https://github.com/nekokokutan/tikko/releases/download/v1.0.2/Tikko-Setup-1.0.2.exe",
-    "sha256": "20b284b9baa57caef9fc5b04f17c0f2a91a8bc9bd79da119d3bc015ebf5f198d",
+    "version": "1.1.0",
+    "url": "https://github.com/nekokokutan/tikko/releases/download/v1.1.0/Tikko-Setup-1.1.0.exe",
+    "sha256": "98a4f17d388f6f745393a24b4b10718ae57c5822659ec7e3910148606cc8506b",
     "sig_key": "k1",
-    "sig": "RBvXyWwusJQKCQR4xcGlvCvvwU3w0LwFck15gmnwRyyPAqBd7OfgY0/+gqg7ecA5NfCo7JDCD4eyyHT1ddlYDA==",
+    "sig": "xtNuWq0HA7rXlcZFPAM750GkAVme3Vq4VhR60b/Y1qLNmGa2hhlh1hxbVXmsQP6BaA+J6SYkoO7L0z/ZwABuBw==",
     "notes": "",
     "changes": {
       "pt": [
-        "Resumo: cada programa tem uma cor própria no gráfico e na lista. Clique na cor para trocar.",
-        "Passe o mouse numa barra para ver o tempo de cada programa naquele dia ou mês.",
-        "Fechar a barrinha com o botão direito também desliga \"Mostrar a barrinha\".",
-        "\"Abrir junto com o Windows\" mostra o estado certo quando foi mudado no Gerenciador de Tarefas.",
-        "O código do app agora é conferido toda vez que ele abre: se foi alterado, o app não abre."
+        "Conta 7ZONE (opcional): entre com um código enviado ao seu e-mail. Seus ajustes e a lista de programas ficam salvos na conta, trancados antes de sair do seu PC.",
+        "Com a conta, os tempos de todos os seus PCs são somados em Hoje e no Resumo. Programas que você só usa em outro PC aparecem marcados.",
+        "Sem a conta, nada muda: tudo fica no seu PC.",
+        "Ajustes: uma linha nova com nossos outros apps."
       ],
       "en": [
-        "Summary: each program has its own color in the chart and in the list. Click the color to change it.",
-        "Point at a bar to see the time of each program on that day or month.",
-        "Closing the floating bar with a right click also turns off \"Show the floating bar\".",
-        "\"Open with Windows\" shows the right state when it was changed in Task Manager.",
-        "The app code is now checked every time it opens: if it was changed, the app does not start."
+        "7ZONE account (optional): sign in with a code sent to your email. Your settings and program list are saved in your account, locked before they leave your PC.",
+        "With the account, your times from all your PCs are added up in Today and Summary. Programs you only use on another PC are marked.",
+        "Without the account, nothing changes: everything stays on your PC.",
+        "Settings: a new row with our other apps."
       ]
     }
   }
