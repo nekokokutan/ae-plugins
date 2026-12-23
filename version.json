@@ -159,28 +159,28 @@
     }
   },
   "whisk": {
-    "version": "1.4.0",
-    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.4.0/Whisk-Setup-1.4.0.exe",
-    "sha256": "dea43dee37669a85f9fda0f19556e8c6c1add58720bd8d5e1f5124cf176c31d1",
+    "version": "1.4.1",
+    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.4.1/Whisk-Setup-1.4.1.exe",
+    "sha256": "3cf75c114a3a94c9b3246519b51c18bb3a9b208fbeba89a9a7743c4279e51721",
     "sig_key": "k1",
-    "sig": "1tEFX9HRrEnS9fLs3tUy1G0z9Ozo6SNs1vPWvbXM5YTIDsJphhZPnG6riy2Y/vFLvkLPgty+YMQp+9/9kgaRCQ==",
+    "sig": "Epi2VW6Q1M+mtYV3a6Cs9raJnwvtwrBBJxFKpfXG6T0HEf5VQdIidohREl+Ajh6EWNK4ndbxE3PqVXQnsSmFBA==",
     "notes": "",
     "changes": {
       "pt": [
-        "Limpeza de disco refeita: o Whisk agora olha dentro de todas as subpastas de temporários e acha muito mais. A lista aparece sempre antes de apagar.",
-        "Modo agressivo na limpeza de disco: pega também caches de navegadores e programas, miniaturas e relatórios de erro. Senhas, login e favoritos ficam.",
-        "Limpar sozinho: apaga uma vez por dia os temporários que ninguém usou por 2 dias. Vem desligado; ligue na guia Limpeza.",
-        "Seus arquivos: acha arquivos grandes, downloads antigos, repetidos e sobras de programas desinstalados. O que você marcar vai para a Lixeira.",
-        "Guia Saúde do PC: uso do processador, da placa de vídeo e da memória, com histórico de até 1 ano, temperaturas e um aviso separado para cada peça.",
-        "Memória: com o Agressivo ligado, o botão \"Liberar memória\" pega também o programa em uso. Jogos, gravações e lives ficam de fora."
+        "\"Marcar tudo\" em cada lista de Seus arquivos. Nos repetidos, uma cópia de cada arquivo sempre fica.",
+        "Seus arquivos mostra o disco e o caminho inteiro de cada arquivo, com a pasta em destaque.",
+        "Saúde dos discos: Bom, Cuidado ou Ruim, com vida do SSD, horas de uso e setores com defeito nos HDs. Discos por USB podem não informar.",
+        "Aviso quando um disco der sinal de defeito. Dá para desligar em Saúde do PC.",
+        "Corrigido: a temperatura de SSDs do tipo SATA não aparecia.",
+        "Resumo: o texto agora diz que o histórico também vai na cópia trancada da sua conta 7ZONE."
       ],
       "en": [
-        "Disk cleaning redone: Whisk now looks inside every temporary subfolder and finds much more. The list always shows before anything is deleted.",
-        "Aggressive mode for the disk: also takes browser and program caches, thumbnails and error reports. Passwords, sign-ins and bookmarks stay.",
-        "Clean by itself: once a day, deletes temporary files nobody used for 2 days. Off by default; turn it on in the Cleanup tab.",
-        "Your files: finds large files, old downloads, copies and leftovers of uninstalled programs. What you pick goes to the Recycle Bin.",
-        "PC health tab: processor, video card and memory use, with up to 1 year of history, temperatures and a separate notice for each part.",
-        "Memory: with Aggressive on, the \"Free memory\" button also takes the program in use. Games, recordings and live streams are left out."
+        "\"Select all\" in each list of Your files. With copies, one of each file always stays.",
+        "Your files shows the drive and the whole path of each file, with its folder standing out.",
+        "Disk health: Good, Caution or Bad, with SSD life, hours of use and bad sectors on hard disks. Disks connected by USB may not report it.",
+        "A notice when a disk shows signs of failing. You can turn it off in PC health.",
+        "Fixed: the temperature of SATA SSDs did not show.",
+        "Summary: the text now says the history also goes in the locked copy of your 7ZONE account."
       ]
     }
   },
