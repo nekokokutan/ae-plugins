@@ -181,32 +181,32 @@
     }
   },
   "tikko": {
-    "version": "1.2.0",
-    "url": "https://github.com/nekokokutan/tikko/releases/download/v1.2.0/Tikko-Setup-1.2.0.exe",
-    "sha256": "3528f6c34caf490e44e088185f3c31020dcede39e468673ed3e9ceb5c62b86a4",
+    "version": "1.3.2",
+    "url": "https://github.com/nekokokutan/tikko/releases/download/v1.3.2/Tikko-Setup-1.3.2.exe",
+    "sha256": "b118e4a338f905047a9aa8550ec8ac5256e573d9ef4930a985daf65386284f0b",
     "sig_key": "k1",
-    "sig": "CNBrxnzhv99kuHG6PABdhRVf7T2Q1RHd5UyitMlbW8/xqgshkTcOk8cFZctNrgzsVD+TCGWN+6/eFDbAcyC+Ag==",
+    "sig": "Uy3GU2lLh4iVgdanawZUXg8VrtJwcmvEXNoBb7K7wl6nKLZ+J0ulTm56twogTa0ow5O1JdXTb/6r4u3Ixl87BQ==",
     "notes": "",
     "changes": {
       "pt": [
-        "Metas: escolha quantas horas quer fazer por dia, no total ou em cada programa. O Tikko avisa quando você chega lá.",
-        "Aviso quando você volta ao PC, com o tempo que ficou fora. Dá para desligar em Ajustes.",
-        "Adicionar programa ficou mais fácil: toque em \"Clicar na janela\" e clique no programa que você quer contar.",
-        "O Tikko pergunta uma vez se você quer que ele abra junto com o Windows, para não parar de contar depois de reiniciar.",
-        "Botão \"Enviar feedback\" em Ajustes: conte uma ideia, um erro ou um elogio sem sair do app.",
-        "Instalador novo: a mesma janela para instalar, reparar e desinstalar, em português ou inglês. Se algo der errado no meio, a versão anterior volta.",
-        "Depois de se atualizar, o app mostra o que mudou.",
-        "Corrigido: com um jogo ou vídeo em tela cheia em outro monitor, o Tikko podia se atualizar no meio."
+        "O Tikko conta sozinho todos os programas que você usa. Prefere só alguns? Escolha em Ajustes.",
+        "Linha do tempo: veja em que horas você usou cada programa. Fica só no seu PC, e dá para apagar quando quiser.",
+        "Tempo do PC: quanto ficou ligado, em uso e ocioso, e a hora em que ligou e desligou. O tempo de render aparece separado do ocioso.",
+        "Jogos: horas, sessões, capa e limite por dia, com aviso. E há quanto tempo o jogo está aberto, mesmo com outra janela na frente.",
+        "Categorias, foco com lembrete de pausa, esta semana comparada com a passada, dias seguidos batendo a meta e o seu ano em uma imagem.",
+        "Projetos: tempo em cada projeto do After Effects, Premiere e Photoshop, com clientes, valor da hora e relatório em PDF ou Excel. Vem desligado.",
+        "Tempo por site no Chrome e no Edge. Vem desligado. Guarda só o nome do site, e só no seu PC.",
+        "Conta 7ZONE: se você formatar o PC, os programas voltam com nome, ícone e tempo. Dá para desligar em Ajustes."
       ],
       "en": [
-        "Goals: choose how many hours you want to do per day, in total or for each program. Tikko tells you when you get there.",
-        "A notice when you come back to the PC, with how long you were away. You can turn it off in Settings.",
-        "Adding a program is easier: press \"Click its window\" and click the program you want to count.",
-        "Tikko asks once if you want it to open with Windows, so it does not stop counting after a restart.",
-        "\"Send feedback\" button in Settings: tell us an idea, a bug or something you liked without leaving the app.",
-        "New installer: one window to install, repair and uninstall, in English or Portuguese. If something goes wrong halfway, the previous version comes back.",
-        "After an update, the app shows what changed.",
-        "Fixed: with a game or video in full screen on another monitor, Tikko could update in the middle of it."
+        "Tikko counts every program you use by itself. Prefer only a few? Pick them in Settings.",
+        "Timeline: see the hours at which you used each program. It stays on your PC, and you can delete it anytime.",
+        "PC time: how long it was on, in use and idle, and when it was turned on and off. Time spent rendering shows apart from idle.",
+        "Games: hours, sessions, cover and a daily limit that lets you know. Also how long the game has been open, even with another window in front.",
+        "Categories, focus timer with break reminder, this week against the last one, days in a row meeting your goal, and your year in an image.",
+        "Projects: time on each After Effects, Premiere and Photoshop project, with clients, hourly rate and a PDF or Excel report. Off until you turn it on.",
+        "Time per site in Chrome and Edge. Off until you turn it on. It saves only the site's name, only on your PC.",
+        "7ZONE account: if you format your PC, your programs come back with name, icon and time. You can turn that off in Settings."
       ]
     }
   }
