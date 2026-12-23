@@ -57,10 +57,32 @@
     "notes": "",
     "changes": {
       "pt": [
-        "Comissões: some o aviso \"Não entendi parte da lista\" quando a lista está completa."
+        "Comissões: some o aviso \"Não entendi parte da lista\" quando a lista está completa.",
+        "Os logins das redes agora ficam criptografados no seu PC. Os que você já tem são convertidos sozinhos, sem precisar entrar de novo.",
+        "Enquanto você esteve fora: com o PC bloqueado, dormindo ou parado, os avisos esperam e viram um resumo só quando você volta. Dá para desligar em Não perturbe.",
+        "Escolha a importância de cada aviso: Normal, Urgente (aparece mesmo em jogo ou no Não perturbe) ou Só no histórico.",
+        "Filtro em cada aviso: só avisar com certas palavras ou pessoas, ou nunca avisar com elas.",
+        "Juntar avisos parecidos: 12 curtidas viram um aviso só. Nos avisos que você já tem vem desligado; ligue em Editar.",
+        "Página Comissões para quem vende no VGen: prazos, cliente esperando resposta e aviso quando um artista que você segue abre vagas. Ligue em Ajustes.",
+        "Temas prontos para o aviso na tela: Minimalista, Neon, Fofo e Pixel. Ficam em Na tela, Aparência.",
+        "O histórico mostra Guardado enquanto o aviso ainda não apareceu na tela.",
+        "Avisos com título muito comprido não passam mais da borda.",
+        "Atualizar com o Flare aberto ficou mais firme.",
+        "Os ícones dos nossos outros apps levam para a página de cada um no nosso site."
       ],
       "en": [
-        "Commissions: the \"part of the list\" notice no longer shows when the list is complete."
+        "Commissions: the \"part of the list\" notice no longer shows when the list is complete.",
+        "Your network logins are now encrypted on your PC. The ones you already have are converted automatically, with no need to sign in again.",
+        "While you were away: with the PC locked, asleep or idle, alerts wait and become a single summary when you come back. You can turn it off in Do Not Disturb.",
+        "Choose how important each alert is: Normal, Urgent (shows even in games or Do Not Disturb) or History only.",
+        "A filter in each alert: only alert for certain words or people, or never alert for them.",
+        "Group similar alerts: 12 likes become a single alert. It starts off in the alerts you already have; turn it on in Edit.",
+        "Commissions page for VGen sellers: deadlines, clients waiting for a reply, and an alert when an artist you follow opens commissions. Turn it on in Settings.",
+        "Ready-made themes for the on-screen alert: Minimal, Neon, Cute and Pixel. Find them in On Screen, Appearance.",
+        "History shows Saved while an alert hasn't appeared on screen yet.",
+        "Alerts with a very long title no longer run past the edge.",
+        "Updating while Flare is open is more reliable.",
+        "The icons of our other apps now open each app's page on our website."
       ]
     }
   },
