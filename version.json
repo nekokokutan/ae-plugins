@@ -159,28 +159,24 @@
     }
   },
   "whisk": {
-    "version": "1.4.1",
-    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.4.1/Whisk-Setup-1.4.1.exe",
-    "sha256": "3cf75c114a3a94c9b3246519b51c18bb3a9b208fbeba89a9a7743c4279e51721",
+    "version": "1.5.1",
+    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.5.1/Whisk-Setup-1.5.1.exe",
+    "sha256": "b66953a3d4b278c3eb1454fd8189cf2765e81a7030b0f8c2b478bf144b2e5c0f",
     "sig_key": "k1",
-    "sig": "Epi2VW6Q1M+mtYV3a6Cs9raJnwvtwrBBJxFKpfXG6T0HEf5VQdIidohREl+Ajh6EWNK4ndbxE3PqVXQnsSmFBA==",
+    "sig": "w678lRVBQS7GRAUfzUAMXg4EsJ1IAlAES93RUy9cgr1JBKdlNmJsIV0TCsVQUj7xng2ckIoExQMJNgwWUi2aBQ==",
     "notes": "",
     "changes": {
       "pt": [
-        "\"Marcar tudo\" em cada lista de Seus arquivos. Nos repetidos, uma cópia de cada arquivo sempre fica.",
-        "Seus arquivos mostra o disco e o caminho inteiro de cada arquivo, com a pasta em destaque.",
-        "Saúde dos discos: Bom, Cuidado ou Ruim, com vida do SSD, horas de uso e setores com defeito nos HDs. Discos por USB podem não informar.",
-        "Aviso quando um disco der sinal de defeito. Dá para desligar em Saúde do PC.",
-        "Corrigido: a temperatura de SSDs do tipo SATA não aparecia.",
-        "Resumo: o texto agora diz que o histórico também vai na cópia trancada da sua conta 7ZONE."
+        "Temperatura do processador: ligue o leitor em Saúde do PC, clicando em Ligar. É opcional e vem desligado.",
+        "O leitor instala o PawnIO, um driver assinado e de código aberto. O Windows pede sua permissão uma vez, e o botão Remover tira tudo.",
+        "Temperatura da memória também, se os seus pentes tiverem sensor. Se não tiverem, o Whisk avisa.",
+        "Sem o leitor, o Whisk também lê do Core Temp e do MSI Afterburner, além do HWiNFO e do LibreHardwareMonitor, quando um deles está aberto."
       ],
       "en": [
-        "\"Select all\" in each list of Your files. With copies, one of each file always stays.",
-        "Your files shows the drive and the whole path of each file, with its folder standing out.",
-        "Disk health: Good, Caution or Bad, with SSD life, hours of use and bad sectors on hard disks. Disks connected by USB may not report it.",
-        "A notice when a disk shows signs of failing. You can turn it off in PC health.",
-        "Fixed: the temperature of SATA SSDs did not show.",
-        "Summary: the text now says the history also goes in the locked copy of your 7ZONE account."
+        "Processor temperature: turn on the reader in PC health by clicking Turn on. It is optional and off by default.",
+        "The reader installs PawnIO, a signed, open source driver. Windows asks for your permission once, and the Remove button takes it all away.",
+        "Memory temperature too, if your sticks have a sensor. If they do not, Whisk tells you.",
+        "Without the reader, Whisk also reads from Core Temp and MSI Afterburner, besides HWiNFO and LibreHardwareMonitor, while one of them is open."
       ]
     }
   },
