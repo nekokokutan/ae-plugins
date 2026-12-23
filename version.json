@@ -25,20 +25,26 @@
     }
   },
   "nexus": {
-    "version": "2.7.2",
-    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.7.2/7ZONE-Nexus-Setup.exe",
-    "sha256": "969bc7d5f1b10c181240f2630a67eaf8f3cd6ae52f78bee96acdea33c4317bec",
+    "version": "2.7.3",
+    "url": "https://github.com/nekokokutan/nexus/releases/download/v2.7.3/7ZONE-Nexus-Setup.exe",
+    "sha256": "84a40266ea39095e11b6a0fccb1d54de52dd4e5534aa683d2855b1b4dbfd82cd",
     "sig_key": "k1",
-    "sig": "0qox21FoqzpB5h/6IVPaFOAd5g0M4DyybYT1PDlhwinc9BEqTtt/LtgnGnWcUeZknJCjXTR5YVj93VFLHml6DQ==",
+    "sig": "P4UCk31Mgg/ZeX2RaZTpSQl3DiAZVFH8Azbfp/R164W2RBAs88Ux/zVnvUgYnRNB6JFsUSYF+HUWb/FbsFR1Aw==",
     "notes": "",
     "changes": {
       "en": [
-        "The setup guide now ends by showing how to get your first result in seconds.",
-        "Shortcut names in the guide now show in Portuguese."
+        "New game, Mimi's Key Shop: build keyboards by hand for each customer, then type on them to hear how they sound.",
+        "One screen to sign in or create your account: type your email, no password.",
+        "Too many wrong codes now says so, instead of saying the code expired.",
+        "Automatic captions now work when your Windows user name has accents.",
+        "Our other apps now open their page on 7zone.com.br."
       ],
       "pt": [
-        "O guia de início agora termina mostrando como ter seu primeiro resultado em segundos.",
-        "Os nomes dos atalhos do guia aparecem em português."
+        "Jogo novo, Teclados da Mimi: monte teclados à mão para cada cliente e digite neles para ouvir o som.",
+        "Uma tela só para entrar ou criar a conta: digite seu e-mail, sem senha.",
+        "Errar o código muitas vezes agora mostra o motivo certo, em vez de dizer que ele venceu.",
+        "A legenda automática agora funciona quando seu usuário do Windows tem acento.",
+        "Nossos outros apps agora abrem a página deles em 7zone.com.br."
       ]
     }
   },
