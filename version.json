@@ -1,26 +1,28 @@
 {
   "schema": 1,
   "plugins": {
-    "version": "1.2.1",
-    "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.2.1/7ZONE-Plugins-Setup.exe",
-    "sha256": "8ad121ddae6c3a55d79934403a83e9f836f91528b61a1bf66a764760d2b417c3",
+    "version": "1.2.2",
+    "url": "https://github.com/nekokokutan/ae-plugins/releases/download/v1.2.2/7ZONE-Plugins-Setup.exe",
+    "sha256": "35b4f97ded61f13e8952383601ff2421a2838c3b39d60bb2ea713b8aba1d2d1c",
     "sig_key": "k1",
-    "sig": "nvwVe2YZgJL0YfP5zlgbob6YwLQiu33vDOk+5T7hfyqe698IZ6fZU1ZnvL4vRXkYMm9OE2plOLWR3nj5vPdXAw==",
+    "sig": "4BLhbZmVYNPuEG2LKpa8PeJ5PCOkHH6jd3bfBzHfc9enWIEm0SoAZgcpiDFDUaaKCNO9E3q/D8wUDIUgRzgPCg==",
     "notes": "",
     "changes": {
       "pt": [
-        "Correção de segurança: o instalador não abre mais o instalador do Nexus que estiver na mesma pasta. Para ter o Nexus, abra o instalador dele.",
-        "O instalador só usa arquivos do próprio Windows, nunca os da pasta em que ele está.",
-        "A Instalação limpa agora avisa que também apaga a licença deste PC.",
-        "Se o instalador novo não abrir, a mensagem diz o que fazer.",
-        "Os efeitos em si não mudaram."
+        "7PhysX: o Detect Shape reconhece mechas encaracoladas (em G, em S, em espiral) e põe 3 pinos fixos na base e mais pinos de balanço nos cachos.",
+        "7PhysX: em mecha encaracolada, cada parte segue só a própria volta e não puxa mais outras partes da arte.",
+        "7PhysX: o Mesh Reach agora se ajusta sozinho à grossura da mecha.",
+        "7PhysX: um pedaço solto da arte, sem pino, fica parado no lugar em vez de ser amassado.",
+        "7PhysX: duas mechas separadas na mesma camada não se puxam mais.",
+        "Os outros plug-ins não mudaram."
       ],
       "en": [
-        "Security fix: the installer no longer runs a Nexus installer found in the same folder. To get Nexus, open its own installer.",
-        "The installer only uses files that belong to Windows, never the ones in the folder it is in.",
-        "Clean install now says that it also deletes the license on this PC.",
-        "If the new installer does not open, the message says what to do.",
-        "The effects themselves did not change."
+        "7PhysX: Detect Shape now recognizes curly locks (G, S and spiral shapes) and adds 3 fixed pins at the base plus more sway pins on the curls.",
+        "7PhysX: on a curly lock, each part follows only its own turn and no longer pulls other parts of the art.",
+        "7PhysX: Mesh Reach now adjusts to the thickness of the lock by itself.",
+        "7PhysX: a loose piece of art with no pin stays still instead of being crumpled.",
+        "7PhysX: two separate locks on the same layer no longer pull each other.",
+        "The other plug-ins did not change."
       ]
     }
   },

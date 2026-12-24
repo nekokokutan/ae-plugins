@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.2 (2026-12-24)
+
+- 7PhysX: Detect Shape now recognizes curly locks (G, S and spiral shapes) and adds 3 fixed pins at the base plus more sway pins on the curls.
+- 7PhysX: on a curly lock, each part follows only its own turn and no longer pulls other parts of the art.
+- 7PhysX: Mesh Reach now adjusts to the thickness of the lock by itself.
+- 7PhysX: a loose piece of art with no pin stays still instead of being crumpled.
+- 7PhysX: two separate locks on the same layer no longer pull each other.
+- The other plug-ins did not change.
+
 ## 1.2.1 (2026-12-22)
 
 - Security fix: the installer no longer runs a Nexus installer found in the same folder. To get Nexus, open its own installer.
