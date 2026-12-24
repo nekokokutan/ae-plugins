@@ -165,24 +165,18 @@
     }
   },
   "whisk": {
-    "version": "1.5.1",
-    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.5.1/Whisk-Setup-1.5.1.exe",
-    "sha256": "b66953a3d4b278c3eb1454fd8189cf2765e81a7030b0f8c2b478bf144b2e5c0f",
+    "version": "1.5.2",
+    "url": "https://github.com/nekokokutan/whisk/releases/download/v1.5.2/Whisk-Setup-1.5.2.exe",
+    "sha256": "1b14836f8121a8b5938165c4cb50c631052e5da605be3e077ec9206f3b807e5c",
     "sig_key": "k1",
-    "sig": "w678lRVBQS7GRAUfzUAMXg4EsJ1IAlAES93RUy9cgr1JBKdlNmJsIV0TCsVQUj7xng2ckIoExQMJNgwWUi2aBQ==",
+    "sig": "4ielNa/yO+uVmwVzRgOUYqqiy1+Pdvsf6d+0JCSmaoTTKa0ND/w5UaOAjZRFSAcRZCpM6DV7uiwlIZuE1Z3eDg==",
     "notes": "",
     "changes": {
       "pt": [
-        "Temperatura do processador: ligue o leitor em Saúde do PC, clicando em Ligar. É opcional e vem desligado.",
-        "O leitor instala o PawnIO, um driver assinado e de código aberto. O Windows pede sua permissão uma vez, e o botão Remover tira tudo.",
-        "Temperatura da memória também, se os seus pentes tiverem sensor. Se não tiverem, o Whisk avisa.",
-        "Sem o leitor, o Whisk também lê do Core Temp e do MSI Afterburner, além do HWiNFO e do LibreHardwareMonitor, quando um deles está aberto."
+        "Lembrete semanal para quem não tem conta 7ZONE: um cartão pequeno com uma frase por semana. \"Agora não\" fecha, e quem tem conta nunca vê."
       ],
       "en": [
-        "Processor temperature: turn on the reader in PC health by clicking Turn on. It is optional and off by default.",
-        "The reader installs PawnIO, a signed, open source driver. Windows asks for your permission once, and the Remove button takes it all away.",
-        "Memory temperature too, if your sticks have a sensor. If they do not, Whisk tells you.",
-        "Without the reader, Whisk also reads from Core Temp and MSI Afterburner, besides HWiNFO and LibreHardwareMonitor, while one of them is open."
+        "Weekly reminder for people without a 7ZONE account: a small card with one line per week. \"Not now\" closes it, and people with an account never see it."
       ]
     }
   },
