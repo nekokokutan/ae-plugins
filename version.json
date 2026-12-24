@@ -181,32 +181,18 @@
     }
   },
   "tikko": {
-    "version": "1.3.2",
-    "url": "https://github.com/nekokokutan/tikko/releases/download/v1.3.2/Tikko-Setup-1.3.2.exe",
-    "sha256": "b118e4a338f905047a9aa8550ec8ac5256e573d9ef4930a985daf65386284f0b",
+    "version": "1.3.3",
+    "url": "https://github.com/nekokokutan/tikko/releases/download/v1.3.3/Tikko-Setup-1.3.3.exe",
+    "sha256": "0bb4d1ccdaa5adb0d5858b1fc0a9c72de7a3944549fb939e251aa241ee474d1a",
     "sig_key": "k1",
-    "sig": "Uy3GU2lLh4iVgdanawZUXg8VrtJwcmvEXNoBb7K7wl6nKLZ+J0ulTm56twogTa0ow5O1JdXTb/6r4u3Ixl87BQ==",
+    "sig": "MKt5wnZC6NK5X5HrcaDVwtVQHpxrtYShF60zIhOwtMNnHA0+utx5mgHY994oK2N4sOlFC49Xl4Qk5IL2RO4uAA==",
     "notes": "",
     "changes": {
       "pt": [
-        "O Tikko conta sozinho todos os programas que você usa. Prefere só alguns? Escolha em Ajustes.",
-        "Linha do tempo: veja em que horas você usou cada programa. Fica só no seu PC, e dá para apagar quando quiser.",
-        "Tempo do PC: quanto ficou ligado, em uso e ocioso, e a hora em que ligou e desligou. O tempo de render aparece separado do ocioso.",
-        "Jogos: horas, sessões, capa e limite por dia, com aviso. E há quanto tempo o jogo está aberto, mesmo com outra janela na frente.",
-        "Categorias, foco com lembrete de pausa, esta semana comparada com a passada, dias seguidos batendo a meta e o seu ano em uma imagem.",
-        "Projetos: tempo em cada projeto do After Effects, Premiere e Photoshop, com clientes, valor da hora e relatório em PDF ou Excel. Vem desligado.",
-        "Tempo por site no Chrome e no Edge. Vem desligado. Guarda só o nome do site, e só no seu PC.",
-        "Conta 7ZONE: se você formatar o PC, os programas voltam com nome, ícone e tempo. Dá para desligar em Ajustes."
+        "Lembrete semanal para quem não tem conta 7ZONE: um cartão pequeno com uma frase por semana. \"Agora não\" fecha, e quem tem conta nunca vê."
       ],
       "en": [
-        "Tikko counts every program you use by itself. Prefer only a few? Pick them in Settings.",
-        "Timeline: see the hours at which you used each program. It stays on your PC, and you can delete it anytime.",
-        "PC time: how long it was on, in use and idle, and when it was turned on and off. Time spent rendering shows apart from idle.",
-        "Games: hours, sessions, cover and a daily limit that lets you know. Also how long the game has been open, even with another window in front.",
-        "Categories, focus timer with break reminder, this week against the last one, days in a row meeting your goal, and your year in an image.",
-        "Projects: time on each After Effects, Premiere and Photoshop project, with clients, hourly rate and a PDF or Excel report. Off until you turn it on.",
-        "Time per site in Chrome and Edge. Off until you turn it on. It saves only the site's name, only on your PC.",
-        "7ZONE account: if you format your PC, your programs come back with name, icon and time. You can turn that off in Settings."
+        "Weekly reminder for people without a 7ZONE account: a small card with one line per week. \"Not now\" closes it, and people with an account never see it."
       ]
     }
   }
