@@ -10,7 +10,7 @@
 
 <p align="center"><b>Windows · After Effects 2024 or newer</b> · every control unlocked in the trial, no key needed</p>
 
-<p align="center"><b>✦ New in 1.2:</b> a simpler installer that lets you pick which plug-ins stay. Updates install themselves when you close After Effects. 1.2.1 makes the installer safer, so <b>use the latest one</b>.</p>
+<p align="center"><b>✦ New in 1.2.2:</b> 7PhysX handles curly hair. Detect Shape finds G, S and spiral locks, and each curl moves on its own without pulling the rest of the art. <a href="CHANGELOG.md">See every change</a>.</p>
 
 <p align="center"><sub>Windows may show a blue "protected your PC" screen, because the installer has no paid signature yet.<br>Click <b>More info → Run anyway</b>, or <a href="#-is-it-safe">check the file first</a>.</sub></p>
 
@@ -30,7 +30,7 @@
 
 ## ✦ 7PhysX: hair, tails and capes that move on their own
 
-A real physics engine. Drop pins on your art and it moves with weight: hair, tails, ears, capes and props sway by themselves. It can bump into other shapes (colliders), sway with no motion at all, and close a Perfect Loop for stickers and emotes.
+A real physics engine. Drop pins on your art and it moves with weight: hair, tails, ears, capes and props sway by themselves. It can bump into other shapes (colliders), sway with no motion at all, and close a Perfect Loop for stickers and emotes. Curly locks work too: Detect Shape places 3 fixed pins at the base and more sway pins on the curls, and Mesh Reach adjusts to the thickness of the lock by itself.
 
 <p><img src="media/7physx.gif" width="100%" alt="7PhysX: a character's layers react to movement, and fixed points stay in place"></p>
 <p><img src="media/7physx-2.gif" width="100%" alt="7PhysX: a hook swings like a pendulum, and a fish pushes seaweed aside as it swims"></p>
