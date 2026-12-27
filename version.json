@@ -83,46 +83,34 @@
     }
   },
   "rittomi": {
-    "version": "0.1.5",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.5/Rittomi-Live-Setup-0.1.5.exe",
-    "sha256": "a8875d90d6df5e89961d8a72ecaba2bfc980937dab3bc3b30acac35909da923d",
+    "version": "0.1.6",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.6/Rittomi-Live-Setup-0.1.6.exe",
+    "sha256": "02ed2aeb446ea79f33fe19305cbcf6ea178efe8ab24063d3f857713c36b0adc6",
     "sig_key": "k1",
-    "sig": "oIM1aZgUe4gwQtAamZ2Z4a1GoPq4GbszS88lnikYz2IZzjFbaqxt6Zb/j6mKvG7YNmcpxJWzY5Y1tzuJfxPYDA==",
+    "sig": "Vy6BElJYEAUc691AKFR3gjGZm9fpNFbyowOEPZ5bjf1i9lBVfNPrB6i5AFmfbtqu/CK0Ao2nEcl/IE8tLhW/Cw==",
     "notes": "",
     "changes": {
       "pt": [
-        "Pastas com acento: com o app numa pasta com acento ou letras de outros alfabetos (por exemplo, quando o nome de usuário do Windows é João), a atualização pelo próprio app e o \"Abrir com o Windows\" funcionam, e \"Instalar em outra pasta\" instala na pasta certa.",
-        "Clicar fora de uma caixa, lista ou balão aberto fecha, também na faixa de cima da janela (onde se arrasta).",
-        "Conta 7ZONE: o canto diz \"Entrar ou criar conta\", e a janela explica que a conta é criada sozinha na primeira vez.",
-        "\"Conheça nossos outros apps\" abre a página de cada app no site da 7ZONE."
+        "Lembrete semanal, para quem ainda não tem conta 7ZONE: um cartão pequeno com uma frase por semana. \"Agora não\" fecha, e ele nunca aparece com o OBS usando o Rittomi."
       ],
       "en": [
-        "Folders with accents: with the app in a folder with accents or letters from other alphabets (for example, when the Windows user name is João), updating from the app and \"Start with Windows\" work, and \"Install in another folder\" installs in the right folder.",
-        "Clicking outside an open box, list or tooltip closes it, also on the top strip of the window (where you drag it).",
-        "7ZONE account: the corner says \"Sign in or sign up\", and the window explains that the account is created by itself the first time.",
-        "\"Our other apps\" opens each app's page on the 7ZONE site."
+        "Weekly reminder for people who don't have a 7ZONE account yet: a small card with one line per week. \"Not now\" closes it, and it never shows while OBS is using Rittomi."
       ]
     }
   },
   "rittomi_studio": {
-    "version": "0.1.5",
-    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.5/Rittomi-Studio-Setup-0.1.5.exe",
-    "sha256": "3e1bfeec597ec4358f9d50f9f26e969c54d2beb44abc191c38ab96e52444be54",
+    "version": "0.1.6",
+    "url": "https://github.com/nekokokutan/rittomi/releases/download/v0.1.6/Rittomi-Studio-Setup-0.1.6.exe",
+    "sha256": "f6d7dc756ebf54314361cdda9b38fb142d2c70db991333cbf1b6355ae0e6f6a2",
     "sig_key": "k1",
-    "sig": "O1VFWhtY4cFyPd9u55cMVvCmXeriyRsFxhVDDXHakxgtU8nYBw/FJiUjd9cYy1Tr7siDg0IYqXO9PUU/lqOXDA==",
+    "sig": "MIluEsXvY+tIUJ9YtUn2yPCr1eQmL0o6X2G/bTu/6FvNULH3p4ItoKewUDev9iXupv/1IYtSwPFT7RLOqqQhAA==",
     "notes": "",
     "changes": {
       "pt": [
-        "Pastas com acento: com o app numa pasta com acento ou letras de outros alfabetos (por exemplo, quando o nome de usuário do Windows é João), a atualização pelo próprio app e o \"Abrir com o Windows\" funcionam, e \"Instalar em outra pasta\" instala na pasta certa.",
-        "Clicar fora de uma caixa, lista ou balão aberto fecha, também na faixa de cima da janela (onde se arrasta).",
-        "Conta 7ZONE: o canto diz \"Entrar ou criar conta\", e a janela explica que a conta é criada sozinha na primeira vez.",
-        "\"Conheça nossos outros apps\" abre a página de cada app no site da 7ZONE."
+        "Lembrete semanal, para quem ainda não tem conta 7ZONE: um cartão pequeno com uma frase por semana. \"Agora não\" fecha, e ele nunca aparece com o OBS usando o Rittomi."
       ],
       "en": [
-        "Folders with accents: with the app in a folder with accents or letters from other alphabets (for example, when the Windows user name is João), updating from the app and \"Start with Windows\" work, and \"Install in another folder\" installs in the right folder.",
-        "Clicking outside an open box, list or tooltip closes it, also on the top strip of the window (where you drag it).",
-        "7ZONE account: the corner says \"Sign in or sign up\", and the window explains that the account is created by itself the first time.",
-        "\"Our other apps\" opens each app's page on the 7ZONE site."
+        "Weekly reminder for people who don't have a 7ZONE account yet: a small card with one line per week. \"Not now\" closes it, and it never shows while OBS is using Rittomi."
       ]
     }
   },
